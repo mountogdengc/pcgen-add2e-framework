@@ -1,0 +1,60 @@
+CAMPAIGN:AD&D 2e Framework
+RANK:1
+GAMEMODE:adnd2e
+GENRE:Fantasy
+BOOKTYPE:Core
+SETTING:Fantasy
+STATUS:ALPHA
+TYPE:adnd2e.Core
+
+PUBNAMELONG:pcgen-add2e-framework contributors
+PUBNAMESHORT:ADD2E
+PUBNAMEWEB:https://github.com/mountogdengc/pcgen-add2e-framework
+
+SOURCELONG:For Gold and Glory
+SOURCESHORT:FGG
+SOURCEWEB:https://www.drivethrurpg.com/en/product/156530/for-gold-glory
+SOURCEDATE:2015-01
+
+ISOGL:YES
+ISLICENSED:NO
+ISMATURE:NO
+
+COPYRIGHT:Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc.
+COPYRIGHT:System Reference Document Copyright 2000, Wizards of the Coast, Inc.; Authors Jonathan Tweet, Monte Cook, Skip Williams, based on original material by E. Gary Gygax and Dave Arneson.
+COPYRIGHT:OSRIC Copyright 2006-08, Stuart Marshall, adapting material prepared by Matthew J. Finch.
+COPYRIGHT:For Gold and Glory Copyright 2015, Justen Brown.
+COPYRIGHT:PCGen AD&D 2e Framework Copyright 2026, pcgen-add2e-framework contributors.
+
+ALIGNMENT:fgg__align.lst
+STAT:fgg__stats.lst
+SAVE:fgg__saves.lst
+
+ABILITY:fgg_abilities.lst
+ABILITYCATEGORY:fgg_abilitycategories.lst
+ARMORPROF:fgg_armorprofs.lst
+BIOSET:fgg_biosettings.lst
+CLASS:fgg_classes.lst
+COMPANIONMOD:fgg_companionmods.lst
+DEITY:fgg_deities.lst
+DOMAIN:fgg_domains.lst
+EQUIPMENT:fgg_equipment.lst
+EQUIPMOD:fgg_equipmods.lst
+KIT:fgg_kits.lst
+LANGUAGE:fgg_languages.lst
+RACE:fgg_races.lst
+RACE:fgg_monsters.lst
+SHIELDPROF:fgg_shieldprofs.lst
+SKILL:fgg_skills.lst
+SPELL:fgg_spells.lst
+TEMPLATE:fgg_templates.lst
+WEAPONPROF:fgg_weaponprofs.lst
+
+COMPANIONLIST:Mount|ANY
+COMPANIONLIST:Familiar|ANY
+COMPANIONLIST:Follower|ANY
+COMPANIONLIST:Henchman|ANY
+
+HIDETYPE:FEAT|Supernatural|Extraordinary|SpellLike|AttackOption|ModifyAC
+HIDETYPE:SKILL|AutoGain
+HIDETYPE:EQUIP|Starting
