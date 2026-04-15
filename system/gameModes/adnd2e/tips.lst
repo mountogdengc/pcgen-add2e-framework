@@ -1,0 +1,12 @@
+AD&D 2e uses THAC0 (To Hit Armor Class 0) instead of Base Attack Bonus. Lower THAC0 is better.
+Armor Class in AD&D 2e is descending - lower AC is better. Unarmored is AC 10, full plate is AC 1.
+Demi-humans (Dwarf, Elf, Gnome, Half-Elf, Halfling) may multiclass but have racial level limits.
+Humans may dual-class but cannot multiclass. Dual-classing requires high ability scores in both classes.
+Weapon proficiency slots are limited. Using a weapon you are not proficient with incurs a penalty to hit.
+Non-weapon proficiencies represent skills and knowledge. They are checked against an ability score with a modifier.
+Priests (Clerics and Druids) gain bonus spells for high Wisdom.
+Wizards (Mages and Illusionists) must learn spells and are limited by Intelligence in how many they can know.
+Thieves distribute percentage points among their thieving skills at each level.
+Exceptional Strength (18/xx) is only available to warrior-class characters (Fighter, Paladin, Ranger) with STR 18.
+This dataset is based on For Gold & Glory, an AD&D 2e retroclone published as Open Game Content.
+You can override any value by creating a .MOD entry in a separate LST file.

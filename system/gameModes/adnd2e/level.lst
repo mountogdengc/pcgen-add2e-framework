@@ -1,0 +1,4 @@
+# AD&D 2e - Level Advancement
+# Per-class XP tables are handled via XPRequired variables on each class
+# This provides a generic fallback formula
+LEVEL:LEVEL	MINXP:(LEVEL*LEVEL-LEVEL)*500	CSKILLMAX:LEVEL+3	CCSKILLMAX:(LEVEL+3)/2

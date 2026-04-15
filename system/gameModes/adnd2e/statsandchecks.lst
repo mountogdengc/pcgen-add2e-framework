@@ -1,0 +1,3 @@
+# AD&D 2e - Stats and Checks
+# Stat modifier tables are defined in the dataset fgg__stats.lst
+# This file left intentionally minimal - bonuses handled via BONUS:VAR in dataset
