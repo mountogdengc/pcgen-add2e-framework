@@ -229,3 +229,72 @@ CLASS:Bard	AUTO:ARMORPROF|Leather|Padded|Studded Leather
 18	BONUS:VAR|XPRequired|1760000	BONUS:ABILITYPOOL|Thief Skill Points|15	CAST:4,4,4,3,3,2
 19	BONUS:VAR|XPRequired|1980000	BONUS:ABILITYPOOL|Thief Skill Points|15	CAST:4,4,4,4,3,2
 20	BONUS:VAR|XPRequired|2200000	BONUS:ABILITYPOOL|Thief Skill Points|15	CAST:4,4,4,4,4,3
+
+###Block: Multiclass Combinations (FG&G Table 2.3)
+
+# Fighter/Cleric
+CLASS:Fighter/Cleric	HD:8	TYPE:PC.Multi	ABB:F/C	MAXLEVEL:20	SOURCEPAGE:p.17	DESC:WARNING - Normally available to: Dwarf, Elf, Gnome, Half-Elf, Halfling. Other race/class combinations may not be standard.
+CLASS:Fighter/Cleric	STARTSKILLPTS:2
+1	BONUS:COMBAT|BAB|CL|TYPE=Base.REPLACE	DEFINE:XPRequired|0
+
+# Fighter/Thief
+CLASS:Fighter/Thief	HD:8	TYPE:PC.Multi	ABB:F/T	MAXLEVEL:20	SOURCEPAGE:p.17	DESC:WARNING - Normally available to: Dwarf, Elf, Half-Elf, Halfling. Other race/class combinations may not be standard.
+CLASS:Fighter/Thief	STARTSKILLPTS:2
+1	BONUS:COMBAT|BAB|CL|TYPE=Base.REPLACE	DEFINE:XPRequired|0
+
+# Cleric/Thief
+CLASS:Cleric/Thief	HD:6	TYPE:PC.Multi	ABB:C/T	MAXLEVEL:20	SOURCEPAGE:p.17	DESC:WARNING - Normally available to: Dwarf, Gnome. Other race/class combinations may not be standard.
+CLASS:Cleric/Thief	STARTSKILLPTS:2
+1	BONUS:COMBAT|BAB|CL|TYPE=Base.REPLACE	DEFINE:XPRequired|0
+
+# Fighter/Mage
+CLASS:Fighter/Mage	HD:6	TYPE:PC.Multi	ABB:F/M	MAXLEVEL:20	SOURCEPAGE:p.17	DESC:WARNING - Normally available to: Elf, Half-Elf. Other race/class combinations may not be standard.
+CLASS:Fighter/Mage	STARTSKILLPTS:2
+1	BONUS:COMBAT|BAB|CL|TYPE=Base.REPLACE	DEFINE:XPRequired|0
+
+# Mage/Thief
+CLASS:Mage/Thief	HD:4	TYPE:PC.Multi	ABB:M/T	MAXLEVEL:20	SOURCEPAGE:p.17	DESC:WARNING - Normally available to: Elf, Half-Elf. Other race/class combinations may not be standard.
+CLASS:Mage/Thief	STARTSKILLPTS:2
+1	BONUS:COMBAT|BAB|CL|TYPE=Base.REPLACE	DEFINE:XPRequired|0
+
+# Cleric/Mage
+CLASS:Cleric/Mage	HD:6	TYPE:PC.Multi	ABB:C/M	MAXLEVEL:20	SOURCEPAGE:p.17	DESC:WARNING - Normally available to: Elf, Half-Elf. Other race/class combinations may not be standard.
+CLASS:Cleric/Mage	STARTSKILLPTS:2
+1	BONUS:COMBAT|BAB|CL|TYPE=Base.REPLACE	DEFINE:XPRequired|0
+
+# Fighter/Mage/Thief
+CLASS:Fighter/Mage/Thief	HD:6	TYPE:PC.Multi	ABB:F/M/T	MAXLEVEL:20	SOURCEPAGE:p.17	DESC:WARNING - Normally available to: Elf, Half-Elf. Other race/class combinations may not be standard.
+CLASS:Fighter/Mage/Thief	STARTSKILLPTS:2
+1	BONUS:COMBAT|BAB|CL|TYPE=Base.REPLACE	DEFINE:XPRequired|0
+
+# Cleric/Fighter/Mage
+CLASS:Cleric/Fighter/Mage	HD:6	TYPE:PC.Multi	ABB:C/F/M	MAXLEVEL:20	SOURCEPAGE:p.17	DESC:WARNING - Normally available to: Elf, Half-Elf. Other race/class combinations may not be standard.
+CLASS:Cleric/Fighter/Mage	STARTSKILLPTS:2
+1	BONUS:COMBAT|BAB|CL|TYPE=Base.REPLACE	DEFINE:XPRequired|0
+
+# Fighter/Illusionist
+CLASS:Fighter/Illusionist	HD:6	TYPE:PC.Multi	ABB:F/I	MAXLEVEL:20	SOURCEPAGE:p.17	DESC:WARNING - Normally available to: Gnome. Other race/class combinations may not be standard.
+CLASS:Fighter/Illusionist	STARTSKILLPTS:2
+1	BONUS:COMBAT|BAB|CL|TYPE=Base.REPLACE	DEFINE:XPRequired|0
+
+# Cleric/Illusionist
+CLASS:Cleric/Illusionist	HD:6	TYPE:PC.Multi	ABB:C/I	MAXLEVEL:20	SOURCEPAGE:p.17	DESC:WARNING - Normally available to: Gnome. Other race/class combinations may not be standard.
+CLASS:Cleric/Illusionist	STARTSKILLPTS:2
+1	BONUS:COMBAT|BAB|CL|TYPE=Base.REPLACE	DEFINE:XPRequired|0
+
+# Illusionist/Thief
+CLASS:Illusionist/Thief	HD:4	TYPE:PC.Multi	ABB:I/T	MAXLEVEL:20	SOURCEPAGE:p.17	DESC:WARNING - Normally available to: Gnome. Other race/class combinations may not be standard.
+CLASS:Illusionist/Thief	STARTSKILLPTS:2
+1	BONUS:COMBAT|BAB|CL|TYPE=Base.REPLACE	DEFINE:XPRequired|0
+
+# Cleric/Ranger
+CLASS:Cleric/Ranger	HD:8	TYPE:PC.Multi	ABB:C/R	MAXLEVEL:20	SOURCEPAGE:p.17	DESC:WARNING - Normally available to: Half-Elf. Other race/class combinations may not be standard.
+CLASS:Cleric/Ranger	STARTSKILLPTS:2
+1	BONUS:COMBAT|BAB|CL|TYPE=Base.REPLACE	DEFINE:XPRequired|0
+
+###Block: Psionicist (skeleton)
+
+# Psionicist - Users fill from The Complete Psionics Handbook
+CLASS:Psionicist	HD:6	TYPE:PC.Base	ABB:Psi	MAXLEVEL:20	SOURCEPAGE:p.0	DESC:Psionicist class skeleton. Fill progression from The Complete Psionics Handbook.
+CLASS:Psionicist	STARTSKILLPTS:2
+1	BONUS:COMBAT|BAB|CL/3|TYPE=Base.REPLACE	DEFINE:XPRequired|0	DEFINE:PSP|0	DEFINE:MAC|10	DEFINE:MTHAC0|20	BONUS:SAVE|BASE.Paralyzation/Poison/Death|14	BONUS:SAVE|BASE.Rod/Staff/Wand|11	BONUS:SAVE|BASE.Petrification/Polymorph|13	BONUS:SAVE|BASE.Breath Weapon|15	BONUS:SAVE|BASE.Spell|12
