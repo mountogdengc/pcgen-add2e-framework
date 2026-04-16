@@ -1,1 +1,100 @@
 SOURCELONG:For Gold and Glory	SOURCESHORT:FGG	SOURCEWEB:https://www.drivethrurpg.com/en/product/156530/for-gold-glory	SOURCEDATE:2015-01
+
+###Block:Axes
+
+Battle Axe	PROFICIENCY:WEAPON|Battle Axe	TYPE:Weapon.Melee.Martial.Slashing	COST:5	WT:7	DAMAGE:1d8	CRITMULT:x2	CRITRANGE:1	WIELD:OneHanded	SIZE:M	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|7	SOURCEPAGE:p.43
+Hand Axe	PROFICIENCY:WEAPON|Hand Axe	TYPE:Weapon.Melee.Ranged.Thrown.Simple.Slashing	COST:1	WT:5	DAMAGE:1d6	CRITMULT:x2	CRITRANGE:1	WIELD:Light	SIZE:M	RANGE:10	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|4	SOURCEPAGE:p.43
+
+###Block:Bows
+
+Composite Long Bow	PROFICIENCY:WEAPON|Composite Long Bow	TYPE:Weapon.Ranged.Martial	COST:100	WT:3	WIELD:TwoHanded	SIZE:L	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|7	SOURCEPAGE:p.43
+Composite Short Bow	PROFICIENCY:WEAPON|Composite Short Bow	TYPE:Weapon.Ranged.Martial	COST:75	WT:2	WIELD:TwoHanded	SIZE:M	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|6	SOURCEPAGE:p.43
+Long Bow	PROFICIENCY:WEAPON|Long Bow	TYPE:Weapon.Ranged.Martial	COST:75	WT:3	WIELD:TwoHanded	SIZE:L	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|8	SOURCEPAGE:p.43
+Short Bow	PROFICIENCY:WEAPON|Short Bow	TYPE:Weapon.Ranged.Simple	COST:30	WT:2	WIELD:TwoHanded	SIZE:M	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|7	SOURCEPAGE:p.43
+
+###Block:Ammunition
+
+Flight Arrow	PROFICIENCY:WEAPON|Flight Arrow	TYPE:Weapon.Ammunition.Piercing	COST:0.03	WT:0	DAMAGE:1d6	CRITMULT:x2	CRITRANGE:1	SIZE:S	SOURCEPAGE:p.43
+Sheaf Arrow	PROFICIENCY:WEAPON|Sheaf Arrow	TYPE:Weapon.Ammunition.Piercing	COST:0.05	WT:0	DAMAGE:1d8	CRITMULT:x2	CRITRANGE:1	SIZE:S	SOURCEPAGE:p.43
+Hand Quarrel	PROFICIENCY:WEAPON|Hand Quarrel	TYPE:Weapon.Ammunition.Piercing	COST:1	WT:0	DAMAGE:1d3	CRITMULT:x2	CRITRANGE:1	SIZE:S	SOURCEPAGE:p.43
+Heavy Quarrel	PROFICIENCY:WEAPON|Heavy Quarrel	TYPE:Weapon.Ammunition.Piercing	COST:0.02	WT:0	DAMAGE:1d4+1	CRITMULT:x2	CRITRANGE:1	SIZE:S	SOURCEPAGE:p.43
+Light Quarrel	PROFICIENCY:WEAPON|Light Quarrel	TYPE:Weapon.Ammunition.Piercing	COST:0.01	WT:0	DAMAGE:1d4	CRITMULT:x2	CRITRANGE:1	SIZE:S	SOURCEPAGE:p.43
+Sling Bullet	PROFICIENCY:WEAPON|Sling Bullet	TYPE:Weapon.Ammunition.Bludgeoning	COST:0.01	WT:0.5	DAMAGE:1d4+1	CRITMULT:x2	CRITRANGE:1	SIZE:S	SOURCEPAGE:p.43
+Sling Stone	PROFICIENCY:WEAPON|Sling Stone	TYPE:Weapon.Ammunition.Bludgeoning	COST:0	WT:0.5	DAMAGE:1d4	CRITMULT:x2	CRITRANGE:1	SIZE:S	SOURCEPAGE:p.43
+
+###Block:Crossbows
+
+Hand Crossbow	PROFICIENCY:WEAPON|Hand Crossbow	TYPE:Weapon.Ranged.Martial	COST:300	WT:3	WIELD:OneHanded	SIZE:S	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|5	SOURCEPAGE:p.43
+Heavy Crossbow	PROFICIENCY:WEAPON|Heavy Crossbow	TYPE:Weapon.Ranged.Martial	COST:50	WT:14	WIELD:TwoHanded	SIZE:M	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|10	SOURCEPAGE:p.43
+Light Crossbow	PROFICIENCY:WEAPON|Light Crossbow	TYPE:Weapon.Ranged.Simple	COST:35	WT:7	WIELD:TwoHanded	SIZE:M	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|7	SOURCEPAGE:p.43
+
+###Block:Blunt Weapons
+
+Club	PROFICIENCY:WEAPON|Club	TYPE:Weapon.Melee.Simple.Bludgeoning	COST:0	WT:3	DAMAGE:1d6	CRITMULT:x2	CRITRANGE:1	WIELD:OneHanded	SIZE:M	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|4	SOURCEPAGE:p.43
+Footman's Flail	PROFICIENCY:WEAPON|Footman's Flail	TYPE:Weapon.Melee.Martial.Bludgeoning	COST:15	WT:15	DAMAGE:1d6+1	CRITMULT:x2	CRITRANGE:1	WIELD:OneHanded	SIZE:M	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|7	SOURCEPAGE:p.43
+Footman's Mace	PROFICIENCY:WEAPON|Footman's Mace	TYPE:Weapon.Melee.Martial.Bludgeoning	COST:8	WT:10	DAMAGE:1d6+1	CRITMULT:x2	CRITRANGE:1	WIELD:OneHanded	SIZE:M	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|7	SOURCEPAGE:p.43
+Horseman's Flail	PROFICIENCY:WEAPON|Horseman's Flail	TYPE:Weapon.Melee.Martial.Bludgeoning	COST:8	WT:5	DAMAGE:1d4+1	CRITMULT:x2	CRITRANGE:1	WIELD:OneHanded	SIZE:M	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|6	SOURCEPAGE:p.43
+Horseman's Mace	PROFICIENCY:WEAPON|Horseman's Mace	TYPE:Weapon.Melee.Martial.Bludgeoning	COST:5	WT:6	DAMAGE:1d6	CRITMULT:x2	CRITRANGE:1	WIELD:OneHanded	SIZE:M	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|6	SOURCEPAGE:p.43
+Morning Star	PROFICIENCY:WEAPON|Morning Star	TYPE:Weapon.Melee.Martial.Bludgeoning	COST:10	WT:12	DAMAGE:2d4	CRITMULT:x2	CRITRANGE:1	WIELD:OneHanded	SIZE:M	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|7	SOURCEPAGE:p.43
+Quarterstaff	PROFICIENCY:WEAPON|Quarterstaff	TYPE:Weapon.Melee.Simple.Bludgeoning	COST:0	WT:4	DAMAGE:1d6	CRITMULT:x2	CRITRANGE:1	WIELD:TwoHanded	SIZE:L	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|4	SOURCEPAGE:p.43
+Warhammer	PROFICIENCY:WEAPON|Warhammer	TYPE:Weapon.Melee.Martial.Bludgeoning	COST:2	WT:6	DAMAGE:1d4+1	CRITMULT:x2	CRITRANGE:1	WIELD:OneHanded	SIZE:M	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|4	SOURCEPAGE:p.43
+
+###Block:Picks
+
+Footman's Pick	PROFICIENCY:WEAPON|Footman's Pick	TYPE:Weapon.Melee.Martial.Piercing	COST:8	WT:6	DAMAGE:1d6+1	CRITMULT:x2	CRITRANGE:1	WIELD:OneHanded	SIZE:M	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|7	SOURCEPAGE:p.43
+Horseman's Pick	PROFICIENCY:WEAPON|Horseman's Pick	TYPE:Weapon.Melee.Martial.Piercing	COST:7	WT:4	DAMAGE:1d4+1	CRITMULT:x2	CRITRANGE:1	WIELD:OneHanded	SIZE:M	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|5	SOURCEPAGE:p.43
+
+###Block:Daggers
+
+Dagger	PROFICIENCY:WEAPON|Dagger	TYPE:Weapon.Melee.Ranged.Thrown.Simple.Piercing	COST:2	WT:1	DAMAGE:1d4	CRITMULT:x2	CRITRANGE:1	WIELD:Light	SIZE:S	RANGE:10	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|2	SOURCEPAGE:p.43
+Knife	PROFICIENCY:WEAPON|Knife	TYPE:Weapon.Melee.Simple.Piercing.Slashing	COST:0.5	WT:0.5	DAMAGE:1d3	CRITMULT:x2	CRITRANGE:1	WIELD:Light	SIZE:S	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|2	SOURCEPAGE:p.43
+Sickle	PROFICIENCY:WEAPON|Sickle	TYPE:Weapon.Melee.Simple.Slashing	COST:0.6	WT:3	DAMAGE:1d4+1	CRITMULT:x2	CRITRANGE:1	WIELD:Light	SIZE:S	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|4	SOURCEPAGE:p.43
+
+###Block:Swords
+
+Bastard Sword	PROFICIENCY:WEAPON|Bastard Sword	TYPE:Weapon.Melee.Martial.Slashing	COST:25	WT:10	DAMAGE:2d4	CRITMULT:x2	CRITRANGE:1	WIELD:OneHanded	SIZE:M	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|6	SOURCEPAGE:p.43
+Broad Sword	PROFICIENCY:WEAPON|Broad Sword	TYPE:Weapon.Melee.Martial.Slashing	COST:10	WT:4	DAMAGE:2d4	CRITMULT:x2	CRITRANGE:1	WIELD:OneHanded	SIZE:M	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|5	SOURCEPAGE:p.43
+Khopesh	PROFICIENCY:WEAPON|Khopesh	TYPE:Weapon.Melee.Exotic.Slashing	COST:10	WT:7	DAMAGE:2d4	CRITMULT:x2	CRITRANGE:1	WIELD:OneHanded	SIZE:M	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|9	SOURCEPAGE:p.43
+Long Sword	PROFICIENCY:WEAPON|Long Sword	TYPE:Weapon.Melee.Martial.Slashing	COST:15	WT:4	DAMAGE:1d8	CRITMULT:x2	CRITRANGE:1	WIELD:OneHanded	SIZE:M	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|5	SOURCEPAGE:p.43
+Scimitar	PROFICIENCY:WEAPON|Scimitar	TYPE:Weapon.Melee.Martial.Slashing	COST:15	WT:4	DAMAGE:1d8	CRITMULT:x2	CRITRANGE:1	WIELD:OneHanded	SIZE:M	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|5	SOURCEPAGE:p.43
+Short Sword	PROFICIENCY:WEAPON|Short Sword	TYPE:Weapon.Melee.Martial.Piercing	COST:10	WT:3	DAMAGE:1d6	CRITMULT:x2	CRITRANGE:1	WIELD:Light	SIZE:S	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|3	SOURCEPAGE:p.43
+Two-Handed Sword	PROFICIENCY:WEAPON|Two-Handed Sword	TYPE:Weapon.Melee.Martial.Slashing	COST:50	WT:15	DAMAGE:1d10	CRITMULT:x2	CRITRANGE:1	WIELD:TwoHanded	SIZE:L	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|10	SOURCEPAGE:p.43
+
+###Block:Polearms
+
+Awl Pike	PROFICIENCY:WEAPON|Awl Pike	TYPE:Weapon.Melee.Martial.Piercing.Polearm	COST:5	WT:12	DAMAGE:1d6	CRITMULT:x2	CRITRANGE:1	WIELD:TwoHanded	SIZE:L	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|13	SOURCEPAGE:p.43
+Bardiche	PROFICIENCY:WEAPON|Bardiche	TYPE:Weapon.Melee.Martial.Slashing.Polearm	COST:7	WT:12	DAMAGE:2d4	CRITMULT:x2	CRITRANGE:1	WIELD:TwoHanded	SIZE:L	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|9	SOURCEPAGE:p.43
+Bec de Corbin	PROFICIENCY:WEAPON|Bec de Corbin	TYPE:Weapon.Melee.Martial.Piercing.Bludgeoning.Polearm	COST:8	WT:10	DAMAGE:1d8	CRITMULT:x2	CRITRANGE:1	WIELD:TwoHanded	SIZE:L	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|9	SOURCEPAGE:p.43
+Bill-Guisarme	PROFICIENCY:WEAPON|Bill-Guisarme	TYPE:Weapon.Melee.Martial.Piercing.Slashing.Polearm	COST:7	WT:15	DAMAGE:2d4	CRITMULT:x2	CRITRANGE:1	WIELD:TwoHanded	SIZE:L	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|10	SOURCEPAGE:p.43
+Fauchard	PROFICIENCY:WEAPON|Fauchard	TYPE:Weapon.Melee.Martial.Piercing.Slashing.Polearm	COST:5	WT:7	DAMAGE:1d6	CRITMULT:x2	CRITRANGE:1	WIELD:TwoHanded	SIZE:L	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|8	SOURCEPAGE:p.43
+Fauchard-Fork	PROFICIENCY:WEAPON|Fauchard-Fork	TYPE:Weapon.Melee.Martial.Piercing.Slashing.Polearm	COST:8	WT:9	DAMAGE:1d8	CRITMULT:x2	CRITRANGE:1	WIELD:TwoHanded	SIZE:L	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|8	SOURCEPAGE:p.43
+Glaive	PROFICIENCY:WEAPON|Glaive	TYPE:Weapon.Melee.Martial.Slashing.Polearm	COST:6	WT:8	DAMAGE:1d6	CRITMULT:x2	CRITRANGE:1	WIELD:TwoHanded	SIZE:L	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|8	SOURCEPAGE:p.43
+Glaive-Guisarme	PROFICIENCY:WEAPON|Glaive-Guisarme	TYPE:Weapon.Melee.Martial.Piercing.Slashing.Polearm	COST:10	WT:10	DAMAGE:2d4	CRITMULT:x2	CRITRANGE:1	WIELD:TwoHanded	SIZE:L	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|9	SOURCEPAGE:p.43
+Guisarme	PROFICIENCY:WEAPON|Guisarme	TYPE:Weapon.Melee.Martial.Slashing.Polearm	COST:5	WT:8	DAMAGE:2d4	CRITMULT:x2	CRITRANGE:1	WIELD:TwoHanded	SIZE:L	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|8	SOURCEPAGE:p.43
+Guisarme-Voulge	PROFICIENCY:WEAPON|Guisarme-Voulge	TYPE:Weapon.Melee.Martial.Piercing.Slashing.Polearm	COST:8	WT:15	DAMAGE:2d4	CRITMULT:x2	CRITRANGE:1	WIELD:TwoHanded	SIZE:L	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|10	SOURCEPAGE:p.43
+Halberd	PROFICIENCY:WEAPON|Halberd	TYPE:Weapon.Melee.Martial.Piercing.Slashing.Polearm	COST:10	WT:15	DAMAGE:1d10	CRITMULT:x2	CRITRANGE:1	WIELD:TwoHanded	SIZE:L	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|9	SOURCEPAGE:p.43
+Hook Fauchard	PROFICIENCY:WEAPON|Hook Fauchard	TYPE:Weapon.Melee.Martial.Piercing.Slashing.Polearm	COST:10	WT:8	DAMAGE:1d4	CRITMULT:x2	CRITRANGE:1	WIELD:TwoHanded	SIZE:L	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|9	SOURCEPAGE:p.43
+Lucern Hammer	PROFICIENCY:WEAPON|Lucern Hammer	TYPE:Weapon.Melee.Martial.Piercing.Bludgeoning.Polearm	COST:7	WT:15	DAMAGE:2d4	CRITMULT:x2	CRITRANGE:1	WIELD:TwoHanded	SIZE:L	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|9	SOURCEPAGE:p.43
+Military Fork	PROFICIENCY:WEAPON|Military Fork	TYPE:Weapon.Melee.Martial.Piercing.Polearm	COST:5	WT:7	DAMAGE:1d8	CRITMULT:x2	CRITRANGE:1	WIELD:TwoHanded	SIZE:L	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|7	SOURCEPAGE:p.43
+Partisan	PROFICIENCY:WEAPON|Partisan	TYPE:Weapon.Melee.Martial.Piercing.Polearm	COST:10	WT:8	DAMAGE:1d6	CRITMULT:x2	CRITRANGE:1	WIELD:TwoHanded	SIZE:L	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|9	SOURCEPAGE:p.43
+Ranseur	PROFICIENCY:WEAPON|Ranseur	TYPE:Weapon.Melee.Martial.Piercing.Polearm	COST:6	WT:7	DAMAGE:2d4	CRITMULT:x2	CRITRANGE:1	WIELD:TwoHanded	SIZE:L	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|8	SOURCEPAGE:p.43
+Spetum	PROFICIENCY:WEAPON|Spetum	TYPE:Weapon.Melee.Martial.Piercing.Polearm	COST:5	WT:7	DAMAGE:1d6+1	CRITMULT:x2	CRITRANGE:1	WIELD:TwoHanded	SIZE:L	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|8	SOURCEPAGE:p.43
+Voulge	PROFICIENCY:WEAPON|Voulge	TYPE:Weapon.Melee.Martial.Slashing.Polearm	COST:5	WT:12	DAMAGE:2d4	CRITMULT:x2	CRITRANGE:1	WIELD:TwoHanded	SIZE:L	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|10	SOURCEPAGE:p.43
+
+###Block:Spears and Lances
+
+Spear	PROFICIENCY:WEAPON|Spear	TYPE:Weapon.Melee.Ranged.Thrown.Simple.Piercing	COST:0.8	WT:5	DAMAGE:1d6	CRITMULT:x2	CRITRANGE:1	WIELD:OneHanded	SIZE:M	RANGE:10	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|6	SOURCEPAGE:p.43
+Trident	PROFICIENCY:WEAPON|Trident	TYPE:Weapon.Melee.Ranged.Thrown.Martial.Piercing	COST:15	WT:5	DAMAGE:1d6+1	CRITMULT:x2	CRITRANGE:1	WIELD:OneHanded	SIZE:L	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|7	SOURCEPAGE:p.43
+Heavy Horse Lance	PROFICIENCY:WEAPON|Heavy Horse Lance	TYPE:Weapon.Melee.Martial.Piercing	COST:15	WT:15	DAMAGE:1d8+1	CRITMULT:x2	CRITRANGE:1	WIELD:OneHanded	SIZE:L	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|8	SOURCEPAGE:p.43
+Jousting Lance	PROFICIENCY:WEAPON|Jousting Lance	TYPE:Weapon.Melee.Martial.Piercing	COST:20	WT:20	DAMAGE:1d3	CRITMULT:x2	CRITRANGE:1	WIELD:OneHanded	SIZE:L	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|10	SOURCEPAGE:p.43
+Medium Horse Lance	PROFICIENCY:WEAPON|Medium Horse Lance	TYPE:Weapon.Melee.Martial.Piercing	COST:10	WT:10	DAMAGE:1d6+1	CRITMULT:x2	CRITRANGE:1	WIELD:OneHanded	SIZE:L	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|7	SOURCEPAGE:p.43
+
+###Block:Thrown and Miscellaneous Weapons
+
+Dart	PROFICIENCY:WEAPON|Dart	TYPE:Weapon.Ranged.Simple.Piercing	COST:0.5	WT:0.5	DAMAGE:1d3	CRITMULT:x2	CRITRANGE:1	SIZE:S	RANGE:10	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|2	SOURCEPAGE:p.43
+Harpoon	PROFICIENCY:WEAPON|Harpoon	TYPE:Weapon.Ranged.Martial.Piercing	COST:20	WT:6	DAMAGE:2d4	CRITMULT:x2	CRITRANGE:1	SIZE:L	RANGE:10	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|7	SOURCEPAGE:p.43
+Javelin	PROFICIENCY:WEAPON|Javelin	TYPE:Weapon.Ranged.Simple.Piercing	COST:0.5	WT:2	DAMAGE:1d6	CRITMULT:x2	CRITRANGE:1	SIZE:M	RANGE:20	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|4	SOURCEPAGE:p.43
+Sling	PROFICIENCY:WEAPON|Sling	TYPE:Weapon.Ranged.Simple.Bludgeoning	COST:0.05	WT:0	SIZE:S	RANGE:35	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|6	SOURCEPAGE:p.43
+Staff Sling	PROFICIENCY:WEAPON|Staff Sling	TYPE:Weapon.Ranged.Simple.Bludgeoning	COST:0.02	WT:2	WIELD:TwoHanded	SIZE:M	RANGE:30	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|11	SOURCEPAGE:p.43
+Whip	PROFICIENCY:WEAPON|Whip	TYPE:Weapon.Melee.Exotic	COST:0.1	WT:2	DAMAGE:1d2	CRITMULT:x2	CRITRANGE:1	WIELD:OneHanded	SIZE:M	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|8	SOURCEPAGE:p.43
+Arquebus	PROFICIENCY:WEAPON|Arquebus	TYPE:Weapon.Ranged.Exotic.Piercing	COST:500	WT:10	DAMAGE:1d10	CRITMULT:x2	CRITRANGE:1	WIELD:TwoHanded	SIZE:M	RANGE:50	DEFINE:SpeedFactor|0	BONUS:VAR|SpeedFactor|15	SOURCEPAGE:p.43
