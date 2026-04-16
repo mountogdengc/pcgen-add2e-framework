@@ -1,1 +1,71 @@
 SOURCELONG:For Gold and Glory	SOURCESHORT:FGG	SOURCEWEB:https://www.drivethrurpg.com/en/product/156530/for-gold-glory	SOURCEDATE:2015-01
+
+# Axes
+Battle Axe	TYPE:Martial
+Hand Axe	TYPE:Simple
+# Bows
+Composite Long Bow	TYPE:Martial	HANDS:2
+Composite Short Bow	TYPE:Martial	HANDS:2
+Long Bow	TYPE:Martial	HANDS:2
+Short Bow	TYPE:Simple	HANDS:2
+# Crossbows
+Hand Crossbow	TYPE:Martial
+Heavy Crossbow	TYPE:Martial	HANDS:2
+Light Crossbow	TYPE:Simple	HANDS:2
+# Blunt
+Club	TYPE:Simple
+Footman's Flail	TYPE:Martial
+Footman's Mace	TYPE:Martial
+Horseman's Flail	TYPE:Martial
+Horseman's Mace	TYPE:Martial
+Morning Star	TYPE:Martial
+Quarterstaff	TYPE:Simple	HANDS:2
+Warhammer	TYPE:Martial
+# Picks
+Footman's Pick	TYPE:Martial
+Horseman's Pick	TYPE:Martial
+# Daggers
+Dagger	TYPE:Simple
+Knife	TYPE:Simple
+Sickle	TYPE:Simple
+# Swords
+Bastard Sword	TYPE:Martial
+Broad Sword	TYPE:Martial
+Khopesh	TYPE:Exotic
+Long Sword	TYPE:Martial
+Scimitar	TYPE:Martial
+Short Sword	TYPE:Martial
+Two-Handed Sword	TYPE:Martial	HANDS:2
+# Polearms
+Awl Pike	TYPE:Martial	HANDS:2
+Bardiche	TYPE:Martial	HANDS:2
+Bec de Corbin	TYPE:Martial	HANDS:2
+Bill-Guisarme	TYPE:Martial	HANDS:2
+Fauchard	TYPE:Martial	HANDS:2
+Fauchard-Fork	TYPE:Martial	HANDS:2
+Glaive	TYPE:Martial	HANDS:2
+Glaive-Guisarme	TYPE:Martial	HANDS:2
+Guisarme	TYPE:Martial	HANDS:2
+Guisarme-Voulge	TYPE:Martial	HANDS:2
+Halberd	TYPE:Martial	HANDS:2
+Hook Fauchard	TYPE:Martial	HANDS:2
+Lucern Hammer	TYPE:Martial	HANDS:2
+Military Fork	TYPE:Martial	HANDS:2
+Partisan	TYPE:Martial	HANDS:2
+Ranseur	TYPE:Martial	HANDS:2
+Spetum	TYPE:Martial	HANDS:2
+Voulge	TYPE:Martial	HANDS:2
+# Spears/Lances
+Heavy Horse Lance	TYPE:Martial
+Jousting Lance	TYPE:Martial
+Medium Horse Lance	TYPE:Martial
+Spear	TYPE:Simple
+Trident	TYPE:Martial
+# Thrown/Misc
+Dart	TYPE:Simple
+Harpoon	TYPE:Martial
+Javelin	TYPE:Simple
+Sling	TYPE:Simple
+Staff Sling	TYPE:Simple	HANDS:2
+Whip	TYPE:Exotic
+Arquebus	TYPE:Exotic
