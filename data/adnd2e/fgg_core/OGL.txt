@@ -1,0 +1,19 @@
+OPEN GAME LICENSE Version 1.0a
+
+The full text of the Open Game License v1.0a should be placed here.
+The OGL can be found at: https://www.opengamefoundation.org/ogl/open-game-license-v1-0a/
+
+Section 15 COPYRIGHT NOTICE
+
+Open Game License v 1.0a Copyright 2000, Wizards of the Coast, Inc.
+
+System Reference Document Copyright 2000, Wizards of the Coast, Inc.;
+Authors Jonathan Tweet, Monte Cook, Skip Williams, based on original
+material by E. Gary Gygax and Dave Arneson.
+
+OSRIC Copyright 2006-08, Stuart Marshall, adapting material prepared
+by Matthew J. Finch.
+
+For Gold and Glory Copyright 2015, Justen Brown.
+
+PCGen AD&D 2e Framework Copyright 2026, pcgen-add2e-framework contributors.
