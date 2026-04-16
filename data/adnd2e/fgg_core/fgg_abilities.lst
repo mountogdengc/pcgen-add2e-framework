@@ -1,1 +1,95 @@
 SOURCELONG:For Gold and Glory	SOURCESHORT:FGG	SOURCEWEB:https://www.drivethrurpg.com/en/product/156530/for-gold-glory	SOURCEDATE:2015-01
+
+###Block: Internal Default Ability
+Default	CATEGORY:Internal	ABILITY:Special Ability|AUTOMATIC|TYPE=StatBlock	BONUS:ABILITYPOOL|Exceptional Strength|1|PRESTAT:1,STR=18|!PRESTAT:1,STR=19|PRECLASS:1,Fighter=1,Paladin=1,Ranger=1,Fighter/Cleric=1,Fighter/Thief=1,Fighter/Mage=1,Fighter/Mage/Thief=1,Cleric/Fighter/Mage=1,Fighter/Illusionist=1,Cleric/Ranger=1
+
+###Block: Racial Ability Containers (Internal)
+Racial Abilities ~ Dwarf	CATEGORY:Internal	ABILITY:Special Ability|AUTOMATIC|Dwarf ~ Infravision|Dwarf ~ Save Bonus|Dwarf ~ Detect Stonework
+Racial Abilities ~ Elf	CATEGORY:Internal	ABILITY:Special Ability|AUTOMATIC|Elf ~ Infravision|Elf ~ Sleep Charm Resistance|Elf ~ Detect Secret Doors|Elf ~ Surprise Bonus
+Racial Abilities ~ Gnome	CATEGORY:Internal	ABILITY:Special Ability|AUTOMATIC|Gnome ~ Infravision|Gnome ~ Save Bonus|Gnome ~ Detect Underground
+Racial Abilities ~ Half-Elf	CATEGORY:Internal	ABILITY:Special Ability|AUTOMATIC|Half-Elf ~ Infravision|Half-Elf ~ Sleep Charm Resistance|Half-Elf ~ Detect Secret Doors
+Racial Abilities ~ Halfling	CATEGORY:Internal	ABILITY:Special Ability|AUTOMATIC|Halfling ~ Infravision|Halfling ~ Save Bonus|Halfling ~ Surprise Bonus
+Racial Abilities ~ Half-Orc	CATEGORY:Internal	ABILITY:Special Ability|AUTOMATIC|Half-Orc ~ Infravision
+Racial Abilities ~ Human	CATEGORY:Internal	ABILITY:Special Ability|AUTOMATIC|Human ~ Dual-Class Eligible
+
+###Block: Dwarf Racial Abilities
+Dwarf ~ Infravision	CATEGORY:Special Ability	TYPE:SpecialQuality.RacialAbility	DESC:Infravision to 60 feet.
+Dwarf ~ Save Bonus	CATEGORY:Special Ability	TYPE:SpecialQuality.RacialAbility	DESC:+1 bonus to saving throws vs. magic and poison for every 3.5 points of Constitution.
+Dwarf ~ Detect Stonework	CATEGORY:Special Ability	TYPE:SpecialQuality.RacialAbility	DESC:Detect grade/slope (1-5 on d6), new construction (1-5), sliding/shifting walls (1-4), stonework traps (1-3), approximate depth (1-3).
+
+###Block: Elf Racial Abilities
+Elf ~ Infravision	CATEGORY:Special Ability	TYPE:SpecialQuality.RacialAbility	DESC:Infravision to 60 feet.
+Elf ~ Sleep Charm Resistance	CATEGORY:Special Ability	TYPE:SpecialQuality.RacialAbility	DESC:90%% resistance to sleep and charm spells.
+Elf ~ Detect Secret Doors	CATEGORY:Special Ability	TYPE:SpecialQuality.RacialAbility	DESC:Detect secret doors: 1 in 6 passive, 2 in 6 active search, 3 in 6 for concealed doors.
+Elf ~ Surprise Bonus	CATEGORY:Special Ability	TYPE:SpecialQuality.RacialAbility	DESC:+4 bonus to surprise when alone or with elves/halflings in non-metal armor.
+
+###Block: Gnome Racial Abilities
+Gnome ~ Infravision	CATEGORY:Special Ability	TYPE:SpecialQuality.RacialAbility	DESC:Infravision to 60 feet.
+Gnome ~ Save Bonus	CATEGORY:Special Ability	TYPE:SpecialQuality.RacialAbility	DESC:+1 bonus to saving throws vs. magic for every 3.5 points of Constitution.
+Gnome ~ Detect Underground	CATEGORY:Special Ability	TYPE:SpecialQuality.RacialAbility	DESC:Detect grade/slope (1-5 on d6), unsafe walls (1-7 on d10), approximate depth (1-4 on d6), approximate direction (1-3 on d6).
+
+###Block: Half-Elf Racial Abilities
+Half-Elf ~ Infravision	CATEGORY:Special Ability	TYPE:SpecialQuality.RacialAbility	DESC:Infravision to 30 feet.
+Half-Elf ~ Sleep Charm Resistance	CATEGORY:Special Ability	TYPE:SpecialQuality.RacialAbility	DESC:30%% resistance to sleep and charm spells.
+Half-Elf ~ Detect Secret Doors	CATEGORY:Special Ability	TYPE:SpecialQuality.RacialAbility	DESC:Detect secret doors: 1 in 6 when passing within 10 feet.
+
+###Block: Halfling Racial Abilities
+Halfling ~ Infravision	CATEGORY:Special Ability	TYPE:SpecialQuality.RacialAbility	DESC:Infravision to 30 feet.
+Halfling ~ Save Bonus	CATEGORY:Special Ability	TYPE:SpecialQuality.RacialAbility	DESC:+1 bonus to saving throws vs. magic and poison for every 3.5 points of Constitution.
+Halfling ~ Surprise Bonus	CATEGORY:Special Ability	TYPE:SpecialQuality.RacialAbility	DESC:+4 bonus to surprise rolls when alone or with halflings.
+
+###Block: Half-Orc Racial Abilities
+Half-Orc ~ Infravision	CATEGORY:Special Ability	TYPE:SpecialQuality.RacialAbility	DESC:Infravision to 60 feet.
+
+###Block: Human Racial Abilities
+Human ~ Dual-Class Eligible	CATEGORY:Special Ability	TYPE:SpecialQuality.RacialAbility	DESC:Humans may dual-class. Requires 15+ in prime requisite of current class and 17+ in prime requisite of new class.
+
+###Block: Fighter Class Abilities
+Fighter ~ Multiple Attacks 3/2	CATEGORY:Special Ability	TYPE:SpecialQuality.ClassAbility	DESC:3 attacks every 2 rounds with melee weapons.
+Fighter ~ Multiple Attacks 2/1	CATEGORY:Special Ability	TYPE:SpecialQuality.ClassAbility	DESC:2 attacks per round with melee weapons.
+Fighter ~ Weapon Specialization	CATEGORY:Special Ability	TYPE:SpecialQuality.ClassAbility	DESC:+1 to hit, +2 to damage with specialized weapon. Costs 1 additional weapon proficiency slot.
+
+###Block: Paladin Class Abilities
+Paladin ~ Detect Evil	CATEGORY:Special Ability	TYPE:SpecialQuality.ClassAbility	DESC:Detect evil intent within 60 feet by concentrating.
+Paladin ~ Disease Immunity	CATEGORY:Special Ability	TYPE:SpecialQuality.ClassAbility	DESC:Immune to all diseases.
+Paladin ~ Lay on Hands	CATEGORY:Special Ability	TYPE:SpecialQuality.ClassAbility	DESC:Heal 2 hit points per paladin level once per day by laying on hands.
+Paladin ~ Turn Undead	CATEGORY:Special Ability	TYPE:SpecialQuality.ClassAbility	DESC:Turn undead as a cleric two levels lower.
+
+###Block: Ranger Class Abilities
+Ranger ~ Tracking	CATEGORY:Special Ability	TYPE:SpecialQuality.ClassAbility	DESC:Track creatures in wilderness and underground.
+Ranger ~ Two-Weapon Fighting	CATEGORY:Special Ability	TYPE:SpecialQuality.ClassAbility	DESC:Fight with two weapons without the normal penalties when wearing studded leather armor or lighter.
+Ranger ~ Animal Empathy	CATEGORY:Special Ability	TYPE:SpecialQuality.ClassAbility	DESC:Can befriend and calm wild animals.
+
+###Block: Cleric Class Abilities
+Cleric ~ Turn Undead	CATEGORY:Special Ability	TYPE:SpecialQuality.ClassAbility	DESC:Attempt to turn, destroy, or command undead creatures.
+
+###Block: Druid Class Abilities
+Druid ~ Shape Change	CATEGORY:Special Ability	TYPE:SpecialQuality.ClassAbility	DESC:Can change shape into a natural animal three times per day at 7th level.
+Druid ~ Woodland Stride	CATEGORY:Special Ability	TYPE:SpecialQuality.ClassAbility	DESC:Move through natural undergrowth at normal speed without taking damage.
+Druid ~ Immunity to Fey Charm	CATEGORY:Special Ability	TYPE:SpecialQuality.ClassAbility	DESC:Immune to charm spells cast by woodland creatures.
+
+###Block: Thief Class Abilities
+Thief ~ Backstab x2	CATEGORY:Special Ability	TYPE:SpecialQuality.ClassAbility	DESC:Backstab deals double damage.
+Thief ~ Backstab x3	CATEGORY:Special Ability	TYPE:SpecialQuality.ClassAbility	DESC:Backstab deals triple damage.
+Thief ~ Backstab x4	CATEGORY:Special Ability	TYPE:SpecialQuality.ClassAbility	DESC:Backstab deals quadruple damage.
+Thief ~ Backstab x5	CATEGORY:Special Ability	TYPE:SpecialQuality.ClassAbility	DESC:Backstab deals quintuple damage.
+Thief ~ Read Languages	CATEGORY:Special Ability	TYPE:SpecialQuality.ClassAbility	DESC:Can read languages with 80%% base chance, +5%% per level above 4th.
+Thief ~ Use Scrolls	CATEGORY:Special Ability	TYPE:SpecialQuality.ClassAbility	DESC:Can attempt to use wizard spell scrolls with a chance of failure.
+
+###Block: Bard Class Abilities
+Bard ~ Lore	CATEGORY:Special Ability	TYPE:SpecialQuality.ClassAbility	DESC:Chance to know legends and lore about items, places, or people. Base 5%% per level.
+Bard ~ Inspire Allies	CATEGORY:Special Ability	TYPE:SpecialQuality.ClassAbility	DESC:Through song and poetry, inspire allies granting +1 to attack rolls and +1 to saving throws vs. charm and fear.
+Bard ~ Counter Song	CATEGORY:Special Ability	TYPE:SpecialQuality.ClassAbility	DESC:Use music to counter magical song-based attacks.
+
+###Block: Percentile Strength Abilities
+Exceptional Strength (18/01-50)	CATEGORY:Special Ability	TYPE:ExceptionalStrength	DESC:Exceptional Strength 18/01-50. Hit +1, Dmg +3, Weight Allow 135 lbs.	BONUS:VAR|StrHitAdj|0	BONUS:VAR|StrDmgAdj|1	BONUS:VAR|StrWeightAllow|25
+Exceptional Strength (18/51-75)	CATEGORY:Special Ability	TYPE:ExceptionalStrength	DESC:Exceptional Strength 18/51-75. Hit +2, Dmg +3, Weight Allow 160 lbs.	BONUS:VAR|StrHitAdj|1	BONUS:VAR|StrDmgAdj|1	BONUS:VAR|StrWeightAllow|50
+Exceptional Strength (18/76-90)	CATEGORY:Special Ability	TYPE:ExceptionalStrength	DESC:Exceptional Strength 18/76-90. Hit +2, Dmg +4, Weight Allow 185 lbs.	BONUS:VAR|StrHitAdj|1	BONUS:VAR|StrDmgAdj|2	BONUS:VAR|StrWeightAllow|75
+Exceptional Strength (18/91-99)	CATEGORY:Special Ability	TYPE:ExceptionalStrength	DESC:Exceptional Strength 18/91-99. Hit +2, Dmg +5, Weight Allow 235 lbs.	BONUS:VAR|StrHitAdj|1	BONUS:VAR|StrDmgAdj|3	BONUS:VAR|StrWeightAllow|125
+Exceptional Strength (18/00)	CATEGORY:Special Ability	TYPE:ExceptionalStrength	DESC:Exceptional Strength 18/00. Hit +3, Dmg +6, Weight Allow 335 lbs.	BONUS:VAR|StrHitAdj|2	BONUS:VAR|StrDmgAdj|4	BONUS:VAR|StrWeightAllow|225
+
+###Block: Turn Undead
+# Turn Undead - table reference
+# The turn undead table from FG&G Table 8.7 is a lookup table.
+# PCGen displays the ability; the DM references the table during play.
+# Undead types: Skeleton(1HD), Zombie(2), Ghoul(3-4), Shadow(5), Wight(6), Ghast, Wraith(7), Mummy(8), Spectre(9), Vampire(10), Ghost(11), Lich(12+), Special
