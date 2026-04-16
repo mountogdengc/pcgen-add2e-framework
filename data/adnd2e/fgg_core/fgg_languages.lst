@@ -1,1 +1,19 @@
 SOURCELONG:For Gold and Glory	SOURCESHORT:FGG	SOURCEWEB:https://www.drivethrurpg.com/en/product/156530/for-gold-glory	SOURCEDATE:2015-01
+
+Common	TYPE:Spoken
+Dwarvish	TYPE:Spoken.Racial
+Elvish	TYPE:Spoken.Racial
+Gnomish	TYPE:Spoken.Racial
+Halfling	TYPE:Spoken.Racial
+Goblin	TYPE:Spoken
+Kobold	TYPE:Spoken
+Orcish	TYPE:Spoken
+Gnoll	TYPE:Spoken
+Draconic	TYPE:Spoken
+Giant	TYPE:Spoken
+Ogre	TYPE:Spoken
+Troll	TYPE:Spoken
+Hobgoblin	TYPE:Spoken
+Bugbear	TYPE:Spoken
+Thieves Cant	TYPE:Spoken.Class
+Druidic	TYPE:Spoken.Class
