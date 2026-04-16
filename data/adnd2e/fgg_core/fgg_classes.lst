@@ -1,1 +1,79 @@
 SOURCELONG:For Gold and Glory	SOURCESHORT:FGG	SOURCEWEB:https://www.drivethrurpg.com/en/product/156530/for-gold-glory	SOURCEDATE:2015-01
+
+###Block: Fighter
+CLASS:Fighter	HD:10	TYPE:PC.Base.Warrior	ABB:Ftr	MAXLEVEL:20	SOURCEPAGE:p.19
+CLASS:Fighter	STARTSKILLPTS:2
+CLASS:Fighter	AUTO:ARMORPROF|ARMORTYPE=Light|ARMORTYPE=Medium|ARMORTYPE=Heavy
+CLASS:Fighter	AUTO:SHIELDPROF|SHIELDTYPE=Buckler|SHIELDTYPE=Heavy|SHIELDTYPE=Light|SHIELDTYPE=Tower
+1	BONUS:COMBAT|BAB|CL|TYPE=Base.REPLACE	BONUS:SAVE|BASE.Paralyzation/Poison/Death|14	BONUS:SAVE|BASE.Rod/Staff/Wand|16	BONUS:SAVE|BASE.Petrification/Polymorph|15	BONUS:SAVE|BASE.Breath Weapon|17	BONUS:SAVE|BASE.Spell|17	DEFINE:XPRequired|0	BONUS:ABILITYPOOL|Weapon Proficiencies|4	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|3
+2	BONUS:VAR|XPRequired|2000
+3	BONUS:SAVE|BASE.Paralyzation/Poison/Death|13	BONUS:SAVE|BASE.Rod/Staff/Wand|15	BONUS:SAVE|BASE.Petrification/Polymorph|14	BONUS:SAVE|BASE.Breath Weapon|16	BONUS:SAVE|BASE.Spell|16	BONUS:VAR|XPRequired|4000
+4	BONUS:VAR|XPRequired|8000	BONUS:ABILITYPOOL|Weapon Proficiencies|1	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|1
+5	BONUS:SAVE|BASE.Paralyzation/Poison/Death|11	BONUS:SAVE|BASE.Rod/Staff/Wand|13	BONUS:SAVE|BASE.Petrification/Polymorph|12	BONUS:SAVE|BASE.Breath Weapon|13	BONUS:SAVE|BASE.Spell|14	BONUS:VAR|XPRequired|16000
+6	BONUS:VAR|XPRequired|32000
+7	BONUS:SAVE|BASE.Paralyzation/Poison/Death|10	BONUS:SAVE|BASE.Rod/Staff/Wand|12	BONUS:SAVE|BASE.Petrification/Polymorph|11	BONUS:SAVE|BASE.Breath Weapon|12	BONUS:SAVE|BASE.Spell|13	BONUS:VAR|XPRequired|64000	BONUS:ABILITYPOOL|Weapon Proficiencies|1	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|1	ABILITY:Special Ability|AUTOMATIC|Fighter ~ Multiple Attacks 3/2
+8	BONUS:VAR|XPRequired|125000
+9	BONUS:SAVE|BASE.Paralyzation/Poison/Death|8	BONUS:SAVE|BASE.Rod/Staff/Wand|10	BONUS:SAVE|BASE.Petrification/Polymorph|9	BONUS:SAVE|BASE.Breath Weapon|9	BONUS:SAVE|BASE.Spell|11	BONUS:VAR|XPRequired|250000
+10	BONUS:VAR|XPRequired|500000	BONUS:ABILITYPOOL|Weapon Proficiencies|1	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|1
+11	BONUS:SAVE|BASE.Paralyzation/Poison/Death|7	BONUS:SAVE|BASE.Rod/Staff/Wand|9	BONUS:SAVE|BASE.Petrification/Polymorph|8	BONUS:SAVE|BASE.Breath Weapon|8	BONUS:SAVE|BASE.Spell|10	BONUS:VAR|XPRequired|750000
+12	BONUS:VAR|XPRequired|1000000
+13	BONUS:SAVE|BASE.Paralyzation/Poison/Death|5	BONUS:SAVE|BASE.Rod/Staff/Wand|7	BONUS:SAVE|BASE.Petrification/Polymorph|6	BONUS:SAVE|BASE.Breath Weapon|5	BONUS:SAVE|BASE.Spell|8	BONUS:VAR|XPRequired|1250000	BONUS:ABILITYPOOL|Weapon Proficiencies|1	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|1	ABILITY:Special Ability|AUTOMATIC|Fighter ~ Multiple Attacks 2/1
+14	BONUS:VAR|XPRequired|1500000
+15	BONUS:SAVE|BASE.Paralyzation/Poison/Death|4	BONUS:SAVE|BASE.Rod/Staff/Wand|6	BONUS:SAVE|BASE.Petrification/Polymorph|5	BONUS:SAVE|BASE.Breath Weapon|4	BONUS:SAVE|BASE.Spell|7	BONUS:VAR|XPRequired|1750000
+16	BONUS:VAR|XPRequired|2000000	BONUS:ABILITYPOOL|Weapon Proficiencies|1	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|1
+17	BONUS:SAVE|BASE.Paralyzation/Poison/Death|3	BONUS:SAVE|BASE.Rod/Staff/Wand|5	BONUS:SAVE|BASE.Petrification/Polymorph|4	BONUS:SAVE|BASE.Breath Weapon|4	BONUS:SAVE|BASE.Spell|6	BONUS:VAR|XPRequired|2250000
+18	BONUS:VAR|XPRequired|2500000
+19	BONUS:VAR|XPRequired|2750000	BONUS:ABILITYPOOL|Weapon Proficiencies|1	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|1
+20	BONUS:VAR|XPRequired|3000000
+
+###Block: Paladin
+CLASS:Paladin	HD:10	TYPE:PC.Base.Warrior	ABB:Pal	MAXLEVEL:20	SOURCEPAGE:p.23	SPELLTYPE:Divine	MEMORIZE:YES
+CLASS:Paladin	STARTSKILLPTS:2	DESC:Requires LG alignment. Recommended minimums: STR 12, CON 9, WIS 13, CHA 17.
+CLASS:Paladin	AUTO:ARMORPROF|ARMORTYPE=Light|ARMORTYPE=Medium|ARMORTYPE=Heavy
+CLASS:Paladin	AUTO:SHIELDPROF|SHIELDTYPE=Buckler|SHIELDTYPE=Heavy|SHIELDTYPE=Light|SHIELDTYPE=Tower
+1	BONUS:COMBAT|BAB|CL|TYPE=Base.REPLACE	BONUS:SAVE|BASE.Paralyzation/Poison/Death|14	BONUS:SAVE|BASE.Rod/Staff/Wand|16	BONUS:SAVE|BASE.Petrification/Polymorph|15	BONUS:SAVE|BASE.Breath Weapon|17	BONUS:SAVE|BASE.Spell|17	DEFINE:XPRequired|0	BONUS:ABILITYPOOL|Weapon Proficiencies|4	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|3	ABILITY:Special Ability|AUTOMATIC|Paladin ~ Detect Evil|Paladin ~ Disease Immunity|Paladin ~ Lay on Hands
+2	BONUS:VAR|XPRequired|2250
+3	BONUS:SAVE|BASE.Paralyzation/Poison/Death|13	BONUS:SAVE|BASE.Rod/Staff/Wand|15	BONUS:SAVE|BASE.Petrification/Polymorph|14	BONUS:SAVE|BASE.Breath Weapon|16	BONUS:SAVE|BASE.Spell|16	BONUS:VAR|XPRequired|4500	ABILITY:Special Ability|AUTOMATIC|Paladin ~ Turn Undead
+4	BONUS:VAR|XPRequired|9000	BONUS:ABILITYPOOL|Weapon Proficiencies|1	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|1
+5	BONUS:SAVE|BASE.Paralyzation/Poison/Death|11	BONUS:SAVE|BASE.Rod/Staff/Wand|13	BONUS:SAVE|BASE.Petrification/Polymorph|12	BONUS:SAVE|BASE.Breath Weapon|13	BONUS:SAVE|BASE.Spell|14	BONUS:VAR|XPRequired|18000
+6	BONUS:VAR|XPRequired|36000
+7	BONUS:SAVE|BASE.Paralyzation/Poison/Death|10	BONUS:SAVE|BASE.Rod/Staff/Wand|12	BONUS:SAVE|BASE.Petrification/Polymorph|11	BONUS:SAVE|BASE.Breath Weapon|12	BONUS:SAVE|BASE.Spell|13	BONUS:VAR|XPRequired|75000	BONUS:ABILITYPOOL|Weapon Proficiencies|1	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|1
+8	BONUS:VAR|XPRequired|150000
+9	BONUS:SAVE|BASE.Paralyzation/Poison/Death|8	BONUS:SAVE|BASE.Rod/Staff/Wand|10	BONUS:SAVE|BASE.Petrification/Polymorph|9	BONUS:SAVE|BASE.Breath Weapon|9	BONUS:SAVE|BASE.Spell|11	BONUS:VAR|XPRequired|300000	CAST:1
+10	BONUS:VAR|XPRequired|600000	BONUS:ABILITYPOOL|Weapon Proficiencies|1	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|1	CAST:2
+11	BONUS:SAVE|BASE.Paralyzation/Poison/Death|7	BONUS:SAVE|BASE.Rod/Staff/Wand|9	BONUS:SAVE|BASE.Petrification/Polymorph|8	BONUS:SAVE|BASE.Breath Weapon|8	BONUS:SAVE|BASE.Spell|10	BONUS:VAR|XPRequired|900000	CAST:2,1
+12	BONUS:VAR|XPRequired|1200000	CAST:2,2
+13	BONUS:SAVE|BASE.Paralyzation/Poison/Death|5	BONUS:SAVE|BASE.Rod/Staff/Wand|7	BONUS:SAVE|BASE.Petrification/Polymorph|6	BONUS:SAVE|BASE.Breath Weapon|5	BONUS:SAVE|BASE.Spell|8	BONUS:VAR|XPRequired|1500000	BONUS:ABILITYPOOL|Weapon Proficiencies|1	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|1	CAST:2,2,1
+14	BONUS:VAR|XPRequired|1800000	CAST:3,2,1
+15	BONUS:SAVE|BASE.Paralyzation/Poison/Death|4	BONUS:SAVE|BASE.Rod/Staff/Wand|6	BONUS:SAVE|BASE.Petrification/Polymorph|5	BONUS:SAVE|BASE.Breath Weapon|4	BONUS:SAVE|BASE.Spell|7	BONUS:VAR|XPRequired|2100000	CAST:3,2,1,1
+16	BONUS:VAR|XPRequired|2400000	BONUS:ABILITYPOOL|Weapon Proficiencies|1	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|1	CAST:3,3,2,1
+17	BONUS:SAVE|BASE.Paralyzation/Poison/Death|3	BONUS:SAVE|BASE.Rod/Staff/Wand|5	BONUS:SAVE|BASE.Petrification/Polymorph|4	BONUS:SAVE|BASE.Breath Weapon|4	BONUS:SAVE|BASE.Spell|6	BONUS:VAR|XPRequired|2700000	CAST:3,3,3,1
+18	BONUS:VAR|XPRequired|3000000	CAST:3,3,3,1
+19	BONUS:VAR|XPRequired|3300000	BONUS:ABILITYPOOL|Weapon Proficiencies|1	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|1	CAST:3,3,3,2
+20	BONUS:VAR|XPRequired|3600000	CAST:3,3,3,3
+
+###Block: Ranger
+CLASS:Ranger	HD:10	TYPE:PC.Base.Warrior	ABB:Rgr	MAXLEVEL:20	SOURCEPAGE:p.26	SPELLTYPE:Divine	MEMORIZE:YES
+CLASS:Ranger	STARTSKILLPTS:2	DESC:Recommended minimums: STR 13, DEX 13, CON 14, WIS 14.
+CLASS:Ranger	AUTO:ARMORPROF|ARMORTYPE=Light|ARMORTYPE=Medium|ARMORTYPE=Heavy
+CLASS:Ranger	AUTO:SHIELDPROF|SHIELDTYPE=Buckler|SHIELDTYPE=Heavy|SHIELDTYPE=Light|SHIELDTYPE=Tower
+1	BONUS:COMBAT|BAB|CL|TYPE=Base.REPLACE	BONUS:SAVE|BASE.Paralyzation/Poison/Death|14	BONUS:SAVE|BASE.Rod/Staff/Wand|16	BONUS:SAVE|BASE.Petrification/Polymorph|15	BONUS:SAVE|BASE.Breath Weapon|17	BONUS:SAVE|BASE.Spell|17	DEFINE:XPRequired|0	BONUS:ABILITYPOOL|Weapon Proficiencies|4	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|3	ABILITY:Special Ability|AUTOMATIC|Ranger ~ Tracking|Ranger ~ Two-Weapon Fighting
+2	BONUS:VAR|XPRequired|2250
+3	BONUS:SAVE|BASE.Paralyzation/Poison/Death|13	BONUS:SAVE|BASE.Rod/Staff/Wand|15	BONUS:SAVE|BASE.Petrification/Polymorph|14	BONUS:SAVE|BASE.Breath Weapon|16	BONUS:SAVE|BASE.Spell|16	BONUS:VAR|XPRequired|4500
+4	BONUS:VAR|XPRequired|9000	BONUS:ABILITYPOOL|Weapon Proficiencies|1	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|1
+5	BONUS:SAVE|BASE.Paralyzation/Poison/Death|11	BONUS:SAVE|BASE.Rod/Staff/Wand|13	BONUS:SAVE|BASE.Petrification/Polymorph|12	BONUS:SAVE|BASE.Breath Weapon|13	BONUS:SAVE|BASE.Spell|14	BONUS:VAR|XPRequired|18000
+6	BONUS:VAR|XPRequired|36000
+7	BONUS:SAVE|BASE.Paralyzation/Poison/Death|10	BONUS:SAVE|BASE.Rod/Staff/Wand|12	BONUS:SAVE|BASE.Petrification/Polymorph|11	BONUS:SAVE|BASE.Breath Weapon|12	BONUS:SAVE|BASE.Spell|13	BONUS:VAR|XPRequired|75000	BONUS:ABILITYPOOL|Weapon Proficiencies|1	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|1
+8	BONUS:VAR|XPRequired|150000	CAST:1
+9	BONUS:SAVE|BASE.Paralyzation/Poison/Death|8	BONUS:SAVE|BASE.Rod/Staff/Wand|10	BONUS:SAVE|BASE.Petrification/Polymorph|9	BONUS:SAVE|BASE.Breath Weapon|9	BONUS:SAVE|BASE.Spell|11	BONUS:VAR|XPRequired|300000	CAST:2
+10	BONUS:VAR|XPRequired|600000	BONUS:ABILITYPOOL|Weapon Proficiencies|1	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|1	CAST:2,1
+11	BONUS:SAVE|BASE.Paralyzation/Poison/Death|7	BONUS:SAVE|BASE.Rod/Staff/Wand|9	BONUS:SAVE|BASE.Petrification/Polymorph|8	BONUS:SAVE|BASE.Breath Weapon|8	BONUS:SAVE|BASE.Spell|10	BONUS:VAR|XPRequired|900000	CAST:2,2
+12	BONUS:VAR|XPRequired|1200000	CAST:2,2,1
+13	BONUS:SAVE|BASE.Paralyzation/Poison/Death|5	BONUS:SAVE|BASE.Rod/Staff/Wand|7	BONUS:SAVE|BASE.Petrification/Polymorph|6	BONUS:SAVE|BASE.Breath Weapon|5	BONUS:SAVE|BASE.Spell|8	BONUS:VAR|XPRequired|1500000	BONUS:ABILITYPOOL|Weapon Proficiencies|1	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|1	CAST:3,2,1
+14	BONUS:VAR|XPRequired|1800000	CAST:3,2,2
+15	BONUS:SAVE|BASE.Paralyzation/Poison/Death|4	BONUS:SAVE|BASE.Rod/Staff/Wand|6	BONUS:SAVE|BASE.Petrification/Polymorph|5	BONUS:SAVE|BASE.Breath Weapon|4	BONUS:SAVE|BASE.Spell|7	BONUS:VAR|XPRequired|2100000	CAST:3,3,2
+16	BONUS:VAR|XPRequired|2400000	BONUS:ABILITYPOOL|Weapon Proficiencies|1	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|1	CAST:3,3,3
+17	BONUS:SAVE|BASE.Paralyzation/Poison/Death|3	BONUS:SAVE|BASE.Rod/Staff/Wand|5	BONUS:SAVE|BASE.Petrification/Polymorph|4	BONUS:SAVE|BASE.Breath Weapon|4	BONUS:SAVE|BASE.Spell|6	BONUS:VAR|XPRequired|2700000	CAST:3,3,3
+18	BONUS:VAR|XPRequired|3000000	CAST:3,3,3
+19	BONUS:VAR|XPRequired|3300000	BONUS:ABILITYPOOL|Weapon Proficiencies|1	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|1	CAST:3,3,3
+20	BONUS:VAR|XPRequired|3600000	CAST:3,3,3
