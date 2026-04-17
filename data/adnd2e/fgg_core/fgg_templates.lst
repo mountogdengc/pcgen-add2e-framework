@@ -1,1 +1,15 @@
 SOURCELONG:For Gold and Glory	SOURCESHORT:FGG	SOURCEWEB:https://www.drivethrurpg.com/en/product/156530/for-gold-glory	SOURCEDATE:2015-01
+
+# Multiclass HP averaging
+Multiclass x2	BONUS:HP|CURRENTMAX|/2	TYPE:Multiclass	VISIBLE:NO
+Multiclass x3	BONUS:HP|CURRENTMAX|/3	TYPE:Multiclass	VISIBLE:NO
+
+# Dual-Class (framework)
+Dual-Class	VISIBLE:YES	DESC:Old class abilities are dormant until new class level exceeds old class level.	DEFINE:DualClassOldLevel|0	DEFINE:DualClassDormant|1
+
+# Creature Templates
+Lycanthrope	VISIBLE:YES	DESC:Lycanthrope template - user fills from source book.	RACETYPE:Shapechanger
+Undead Creature	VISIBLE:YES	DESC:Undead creature template.	RACETYPE:Undead	HITDIE:12
+
+# Psionics Scaffolding
+Wild Talent	VISIBLE:YES	DESC:Character has a latent psionic wild talent. Fill details from Complete Psionics Handbook.	DEFINE:PSP|0	BONUS:ABILITYPOOL|Psionic Devotions|1
