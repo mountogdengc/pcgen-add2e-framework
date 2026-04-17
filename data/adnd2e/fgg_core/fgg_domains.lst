@@ -1,1 +1,18 @@
 SOURCELONG:For Gold and Glory	SOURCESHORT:FGG	SOURCEWEB:https://www.drivethrurpg.com/en/product/156530/for-gold-glory	SOURCEDATE:2015-01
+
+All	DESC:Universal sphere - all priests have access.
+Animal	DESC:Spells relating to animals.
+Astral	DESC:Spells involving the Astral Plane.
+Charm	DESC:Spells affecting minds.
+Combat	DESC:Combat-related spells.
+Creation	DESC:Spells that create.
+Divination	DESC:Information-revealing spells.
+Elemental	DESC:Elemental spells.
+Guardian	DESC:Protective and warding spells.
+Healing	DESC:Healing spells.
+Necromantic	DESC:Death and undeath spells.
+Plant	DESC:Plant-affecting spells.
+Protection	DESC:Protective spells.
+Summoning	DESC:Summoning spells.
+Sun	DESC:Light and solar spells.
+Weather	DESC:Weather spells.

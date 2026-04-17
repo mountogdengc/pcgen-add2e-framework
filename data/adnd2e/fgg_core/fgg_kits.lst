@@ -1,1 +1,7 @@
 SOURCELONG:For Gold and Glory	SOURCESHORT:FGG	SOURCEWEB:https://www.drivethrurpg.com/en/product/156530/for-gold-glory	SOURCEDATE:2015-01
+
+# Kits (2e subclasses) are book-specific. Add from Complete Fighter's Handbook, etc.
+# STARTPACK:<Kit Name>	EQUIPBUY:0	VISIBLE:QUALIFY
+# RACE:<Race>	!PRERACE:1,%
+# SKILL:<Skill>	RANK:<ranks>
+# GEAR:<Item>	QTY:<quantity>	LOCATION:Carried

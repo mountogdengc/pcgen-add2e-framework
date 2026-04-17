@@ -1,1 +1,5 @@
 SOURCELONG:For Gold and Glory	SOURCESHORT:FGG	SOURCEWEB:https://www.drivethrurpg.com/en/product/156530/for-gold-glory	SOURCEDATE:2015-01
+
+FOLLOWER:Familiar=1	TYPE:Familiar	HD:1
+FOLLOWER:Mount=1	TYPE:Mount	HD:5
+FOLLOWER:Animal Companion=1	TYPE:Animal Companion	HD:2
