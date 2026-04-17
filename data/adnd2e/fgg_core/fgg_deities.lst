@@ -2,4 +2,4 @@ SOURCELONG:For Gold and Glory	SOURCESHORT:FGG	SOURCEWEB:https://www.drivethrurpg
 
 # Deities are campaign-specific. Add your own following this format:
 # <Name>	ALIGN:<alignment>	DEITYWEAP:<weapon>	DESC:<description>	SYMBOL:<symbol>	PANTHEON:<name>
-The Maker	ALIGN:LG	DEITYWEAP:Warhammer	DESC:Example deity - god of creation and craft. Replace with your campaign deities.	SYMBOL:An anvil	PANTHEON:Example
+The Maker	ALIGN:LG	DEITYWEAP:Warhammer	DESC:Example deity - god of creation and craft. Replace with your campaign deities.	FACT:Symbol|An anvil	PANTHEON:Example

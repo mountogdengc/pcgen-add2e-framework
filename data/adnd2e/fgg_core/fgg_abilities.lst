@@ -1,7 +1,7 @@
 SOURCELONG:For Gold and Glory	SOURCESHORT:FGG	SOURCEWEB:https://www.drivethrurpg.com/en/product/156530/for-gold-glory	SOURCEDATE:2015-01
 
 ###Block: Internal Default Ability
-Default	CATEGORY:Internal	ABILITY:Special Ability|AUTOMATIC|TYPE=StatBlock	BONUS:ABILITYPOOL|Exceptional Strength|1|PRESTAT:1,STR=18|!PRESTAT:1,STR=19|PRECLASS:1,Fighter=1,Paladin=1,Ranger=1,Fighter/Cleric=1,Fighter/Thief=1,Fighter/Mage=1,Fighter/Mage/Thief=1,Cleric/Fighter/Mage=1,Fighter/Illusionist=1,Cleric/Ranger=1
+Default	CATEGORY:Internal	BONUS:ABILITYPOOL|Exceptional Strength|1|PRESTAT:1,STR=18|!PRESTAT:1,STR=19|PRECLASS:1,Fighter=1,Paladin=1,Ranger=1,Fighter/Cleric=1,Fighter/Thief=1,Fighter/Mage=1,Fighter/Mage/Thief=1,Cleric/Fighter/Mage=1,Fighter/Illusionist=1,Cleric/Ranger=1
 
 ###Block: Racial Ability Containers (Internal)
 Racial Abilities ~ Dwarf	CATEGORY:Internal	ABILITY:Special Ability|AUTOMATIC|Dwarf ~ Infravision|Dwarf ~ Save Bonus|Dwarf ~ Detect Stonework

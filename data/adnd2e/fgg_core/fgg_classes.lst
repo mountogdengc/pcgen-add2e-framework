@@ -1,11 +1,11 @@
 SOURCELONG:For Gold and Glory	SOURCESHORT:FGG	SOURCEWEB:https://www.drivethrurpg.com/en/product/156530/for-gold-glory	SOURCEDATE:2015-01
 
 ###Block: Fighter
-CLASS:Fighter	HD:10	TYPE:PC.Base.Warrior	ABB:Ftr	MAXLEVEL:20	SOURCEPAGE:p.19
+CLASS:Fighter	HD:10	TYPE:PC.Base.Warrior	FACT:ABB|Ftr	MAXLEVEL:20	SOURCEPAGE:p.19
 CLASS:Fighter	STARTSKILLPTS:2
 CLASS:Fighter	AUTO:ARMORPROF|ARMORTYPE=Light|ARMORTYPE=Medium|ARMORTYPE=Heavy
-CLASS:Fighter	AUTO:SHIELDPROF|SHIELDTYPE=Buckler|SHIELDTYPE=Heavy|SHIELDTYPE=Light|SHIELDTYPE=Tower
-1	BONUS:COMBAT|BAB|CL|TYPE=Base.REPLACE	BONUS:SAVE|BASE.Paralyzation/Poison/Death|14	BONUS:SAVE|BASE.Rod/Staff/Wand|16	BONUS:SAVE|BASE.Petrification/Polymorph|15	BONUS:SAVE|BASE.Breath Weapon|17	BONUS:SAVE|BASE.Spell|17	DEFINE:XPRequired|0	BONUS:ABILITYPOOL|Weapon Proficiencies|4	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|3
+CLASS:Fighter	AUTO:SHIELDPROF|Buckler|Small Shield|Medium Shield|Body Shield
+1	BONUS:COMBAT|BASEAB|CL|TYPE=Base.REPLACE	BONUS:SAVE|BASE.Paralyzation/Poison/Death|14	BONUS:SAVE|BASE.Rod/Staff/Wand|16	BONUS:SAVE|BASE.Petrification/Polymorph|15	BONUS:SAVE|BASE.Breath Weapon|17	BONUS:SAVE|BASE.Spell|17	DEFINE:XPRequired|0	BONUS:ABILITYPOOL|Weapon Proficiencies|4	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|3
 2	BONUS:VAR|XPRequired|2000
 3	BONUS:SAVE|BASE.Paralyzation/Poison/Death|13	BONUS:SAVE|BASE.Rod/Staff/Wand|15	BONUS:SAVE|BASE.Petrification/Polymorph|14	BONUS:SAVE|BASE.Breath Weapon|16	BONUS:SAVE|BASE.Spell|16	BONUS:VAR|XPRequired|4000
 4	BONUS:VAR|XPRequired|8000	BONUS:ABILITYPOOL|Weapon Proficiencies|1	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|1
@@ -27,11 +27,11 @@ CLASS:Fighter	AUTO:SHIELDPROF|SHIELDTYPE=Buckler|SHIELDTYPE=Heavy|SHIELDTYPE=Lig
 20	BONUS:VAR|XPRequired|3000000
 
 ###Block: Paladin
-CLASS:Paladin	HD:10	TYPE:PC.Base.Warrior	ABB:Pal	MAXLEVEL:20	SOURCEPAGE:p.23	SPELLTYPE:Divine	MEMORIZE:YES
+CLASS:Paladin	HD:10	TYPE:PC.Base.Warrior	FACT:ABB|Pal	MAXLEVEL:20	SOURCEPAGE:p.23	FACT:SpellType|Divine	MEMORIZE:YES
 CLASS:Paladin	STARTSKILLPTS:2	DESC:Requires LG alignment. Recommended minimums: STR 12, CON 9, WIS 13, CHA 17.
 CLASS:Paladin	AUTO:ARMORPROF|ARMORTYPE=Light|ARMORTYPE=Medium|ARMORTYPE=Heavy
-CLASS:Paladin	AUTO:SHIELDPROF|SHIELDTYPE=Buckler|SHIELDTYPE=Heavy|SHIELDTYPE=Light|SHIELDTYPE=Tower
-1	BONUS:COMBAT|BAB|CL|TYPE=Base.REPLACE	BONUS:SAVE|BASE.Paralyzation/Poison/Death|14	BONUS:SAVE|BASE.Rod/Staff/Wand|16	BONUS:SAVE|BASE.Petrification/Polymorph|15	BONUS:SAVE|BASE.Breath Weapon|17	BONUS:SAVE|BASE.Spell|17	DEFINE:XPRequired|0	BONUS:ABILITYPOOL|Weapon Proficiencies|4	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|3	ABILITY:Special Ability|AUTOMATIC|Paladin ~ Detect Evil|Paladin ~ Disease Immunity|Paladin ~ Lay on Hands
+CLASS:Paladin	AUTO:SHIELDPROF|Buckler|Small Shield|Medium Shield|Body Shield
+1	BONUS:COMBAT|BASEAB|CL|TYPE=Base.REPLACE	BONUS:SAVE|BASE.Paralyzation/Poison/Death|14	BONUS:SAVE|BASE.Rod/Staff/Wand|16	BONUS:SAVE|BASE.Petrification/Polymorph|15	BONUS:SAVE|BASE.Breath Weapon|17	BONUS:SAVE|BASE.Spell|17	DEFINE:XPRequired|0	BONUS:ABILITYPOOL|Weapon Proficiencies|4	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|3	ABILITY:Special Ability|AUTOMATIC|Paladin ~ Detect Evil|Paladin ~ Disease Immunity|Paladin ~ Lay on Hands
 2	BONUS:VAR|XPRequired|2250
 3	BONUS:SAVE|BASE.Paralyzation/Poison/Death|13	BONUS:SAVE|BASE.Rod/Staff/Wand|15	BONUS:SAVE|BASE.Petrification/Polymorph|14	BONUS:SAVE|BASE.Breath Weapon|16	BONUS:SAVE|BASE.Spell|16	BONUS:VAR|XPRequired|4500	ABILITY:Special Ability|AUTOMATIC|Paladin ~ Turn Undead
 4	BONUS:VAR|XPRequired|9000	BONUS:ABILITYPOOL|Weapon Proficiencies|1	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|1
@@ -53,11 +53,11 @@ CLASS:Paladin	AUTO:SHIELDPROF|SHIELDTYPE=Buckler|SHIELDTYPE=Heavy|SHIELDTYPE=Lig
 20	BONUS:VAR|XPRequired|3600000	CAST:3,3,3,3
 
 ###Block: Ranger
-CLASS:Ranger	HD:10	TYPE:PC.Base.Warrior	ABB:Rgr	MAXLEVEL:20	SOURCEPAGE:p.26	SPELLTYPE:Divine	MEMORIZE:YES
+CLASS:Ranger	HD:10	TYPE:PC.Base.Warrior	FACT:ABB|Rgr	MAXLEVEL:20	SOURCEPAGE:p.26	FACT:SpellType|Divine	MEMORIZE:YES
 CLASS:Ranger	STARTSKILLPTS:2	DESC:Recommended minimums: STR 13, DEX 13, CON 14, WIS 14.
 CLASS:Ranger	AUTO:ARMORPROF|ARMORTYPE=Light|ARMORTYPE=Medium|ARMORTYPE=Heavy
-CLASS:Ranger	AUTO:SHIELDPROF|SHIELDTYPE=Buckler|SHIELDTYPE=Heavy|SHIELDTYPE=Light|SHIELDTYPE=Tower
-1	BONUS:COMBAT|BAB|CL|TYPE=Base.REPLACE	BONUS:SAVE|BASE.Paralyzation/Poison/Death|14	BONUS:SAVE|BASE.Rod/Staff/Wand|16	BONUS:SAVE|BASE.Petrification/Polymorph|15	BONUS:SAVE|BASE.Breath Weapon|17	BONUS:SAVE|BASE.Spell|17	DEFINE:XPRequired|0	BONUS:ABILITYPOOL|Weapon Proficiencies|4	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|3	ABILITY:Special Ability|AUTOMATIC|Ranger ~ Tracking|Ranger ~ Two-Weapon Fighting
+CLASS:Ranger	AUTO:SHIELDPROF|Buckler|Small Shield|Medium Shield|Body Shield
+1	BONUS:COMBAT|BASEAB|CL|TYPE=Base.REPLACE	BONUS:SAVE|BASE.Paralyzation/Poison/Death|14	BONUS:SAVE|BASE.Rod/Staff/Wand|16	BONUS:SAVE|BASE.Petrification/Polymorph|15	BONUS:SAVE|BASE.Breath Weapon|17	BONUS:SAVE|BASE.Spell|17	DEFINE:XPRequired|0	BONUS:ABILITYPOOL|Weapon Proficiencies|4	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|3	ABILITY:Special Ability|AUTOMATIC|Ranger ~ Tracking|Ranger ~ Two-Weapon Fighting
 2	BONUS:VAR|XPRequired|2250
 3	BONUS:SAVE|BASE.Paralyzation/Poison/Death|13	BONUS:SAVE|BASE.Rod/Staff/Wand|15	BONUS:SAVE|BASE.Petrification/Polymorph|14	BONUS:SAVE|BASE.Breath Weapon|16	BONUS:SAVE|BASE.Spell|16	BONUS:VAR|XPRequired|4500
 4	BONUS:VAR|XPRequired|9000	BONUS:ABILITYPOOL|Weapon Proficiencies|1	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|1
@@ -79,11 +79,11 @@ CLASS:Ranger	AUTO:SHIELDPROF|SHIELDTYPE=Buckler|SHIELDTYPE=Heavy|SHIELDTYPE=Ligh
 20	BONUS:VAR|XPRequired|3600000	CAST:3,3,3
 
 ###Block: Cleric
-CLASS:Cleric	HD:8	TYPE:PC.Base.Priest	ABB:Clr	MAXLEVEL:20	SOURCEPAGE:p.33	SPELLTYPE:Divine	MEMORIZE:YES	BONUS:CASTERLEVEL|Cleric|CL
+CLASS:Cleric	HD:8	TYPE:PC.Base.Priest	FACT:ABB|Clr	MAXLEVEL:20	SOURCEPAGE:p.33	FACT:SpellType|Divine	MEMORIZE:YES	BONUS:CASTERLEVEL|Cleric|CL
 CLASS:Cleric	STARTSKILLPTS:2	DESC:Recommended minimum: WIS 9.
 CLASS:Cleric	AUTO:ARMORPROF|ARMORTYPE=Light|ARMORTYPE=Medium|ARMORTYPE=Heavy
-CLASS:Cleric	AUTO:SHIELDPROF|SHIELDTYPE=Buckler|SHIELDTYPE=Heavy|SHIELDTYPE=Light|SHIELDTYPE=Tower
-1	BONUS:COMBAT|BAB|((CL-1)/3)*2|TYPE=Base.REPLACE	BONUS:SAVE|BASE.Paralyzation/Poison/Death|10	BONUS:SAVE|BASE.Rod/Staff/Wand|14	BONUS:SAVE|BASE.Petrification/Polymorph|13	BONUS:SAVE|BASE.Breath Weapon|16	BONUS:SAVE|BASE.Spell|15	DEFINE:XPRequired|0	BONUS:ABILITYPOOL|Weapon Proficiencies|2	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|4	ABILITY:Special Ability|AUTOMATIC|Cleric ~ Turn Undead	CAST:1
+CLASS:Cleric	AUTO:SHIELDPROF|Buckler|Small Shield|Medium Shield|Body Shield
+1	BONUS:COMBAT|BASEAB|((CL-1)/3)*2|TYPE=Base.REPLACE	BONUS:SAVE|BASE.Paralyzation/Poison/Death|10	BONUS:SAVE|BASE.Rod/Staff/Wand|14	BONUS:SAVE|BASE.Petrification/Polymorph|13	BONUS:SAVE|BASE.Breath Weapon|16	BONUS:SAVE|BASE.Spell|15	DEFINE:XPRequired|0	BONUS:ABILITYPOOL|Weapon Proficiencies|2	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|4	ABILITY:Special Ability|AUTOMATIC|Cleric ~ Turn Undead	CAST:1
 2	BONUS:VAR|XPRequired|1500	CAST:2
 3	BONUS:VAR|XPRequired|3000	CAST:2,1
 4	BONUS:SAVE|BASE.Paralyzation/Poison/Death|9	BONUS:SAVE|BASE.Rod/Staff/Wand|13	BONUS:SAVE|BASE.Petrification/Polymorph|12	BONUS:SAVE|BASE.Breath Weapon|15	BONUS:SAVE|BASE.Spell|14	BONUS:VAR|XPRequired|6000	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|1	CAST:3,2
@@ -105,12 +105,12 @@ CLASS:Cleric	AUTO:SHIELDPROF|SHIELDTYPE=Buckler|SHIELDTYPE=Heavy|SHIELDTYPE=Ligh
 20	BONUS:VAR|XPRequired|2700000	CAST:9,9,9,8,7,5,2
 
 ###Block: Druid
-CLASS:Druid	HD:8	TYPE:PC.Base.Priest	ABB:Drd	MAXLEVEL:20	SOURCEPAGE:p.37	SPELLTYPE:Divine	MEMORIZE:YES	BONUS:CASTERLEVEL|Druid|CL
+CLASS:Druid	HD:8	TYPE:PC.Base.Priest	FACT:ABB|Drd	MAXLEVEL:20	SOURCEPAGE:p.37	FACT:SpellType|Divine	MEMORIZE:YES	BONUS:CASTERLEVEL|Druid|CL
 CLASS:Druid	STARTSKILLPTS:2	DESC:Recommended minimums: WIS 12, CHA 15.
 CLASS:Druid	AUTO:ARMORPROF|Leather|Padded|Studded Leather
 CLASS:Druid	AUTO:SHIELDPROF|Small Shield|Medium Shield
 CLASS:Druid	AUTO:LANG|Druidic
-1	BONUS:COMBAT|BAB|((CL-1)/3)*2|TYPE=Base.REPLACE	BONUS:SAVE|BASE.Paralyzation/Poison/Death|10	BONUS:SAVE|BASE.Rod/Staff/Wand|14	BONUS:SAVE|BASE.Petrification/Polymorph|13	BONUS:SAVE|BASE.Breath Weapon|16	BONUS:SAVE|BASE.Spell|15	DEFINE:XPRequired|0	BONUS:ABILITYPOOL|Weapon Proficiencies|2	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|4	CAST:1
+1	BONUS:COMBAT|BASEAB|((CL-1)/3)*2|TYPE=Base.REPLACE	BONUS:SAVE|BASE.Paralyzation/Poison/Death|10	BONUS:SAVE|BASE.Rod/Staff/Wand|14	BONUS:SAVE|BASE.Petrification/Polymorph|13	BONUS:SAVE|BASE.Breath Weapon|16	BONUS:SAVE|BASE.Spell|15	DEFINE:XPRequired|0	BONUS:ABILITYPOOL|Weapon Proficiencies|2	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|4	CAST:1
 2	BONUS:VAR|XPRequired|2000	CAST:2
 3	BONUS:VAR|XPRequired|4000	CAST:2,1
 4	BONUS:SAVE|BASE.Paralyzation/Poison/Death|9	BONUS:SAVE|BASE.Rod/Staff/Wand|13	BONUS:SAVE|BASE.Petrification/Polymorph|12	BONUS:SAVE|BASE.Breath Weapon|15	BONUS:SAVE|BASE.Spell|14	BONUS:VAR|XPRequired|7500	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|1	CAST:3,2
@@ -132,9 +132,9 @@ CLASS:Druid	AUTO:LANG|Druidic
 20	BONUS:VAR|XPRequired|5500000	CAST:9,9,9,8,7,5,2
 
 ###Block: Mage
-CLASS:Mage	HD:4	TYPE:PC.Base.Wizard	ABB:Mag	MAXLEVEL:20	SOURCEPAGE:p.42	SPELLTYPE:Arcane	MEMORIZE:YES	BONUS:CASTERLEVEL|Mage|CL
+CLASS:Mage	HD:4	TYPE:PC.Base.Wizard	FACT:ABB|Mag	MAXLEVEL:20	SOURCEPAGE:p.42	FACT:SpellType|Arcane	MEMORIZE:YES	BONUS:CASTERLEVEL|Mage|CL
 CLASS:Mage	STARTSKILLPTS:2	DESC:Recommended minimum: INT 9.
-1	BONUS:COMBAT|BAB|CL/3|TYPE=Base.REPLACE	BONUS:SAVE|BASE.Paralyzation/Poison/Death|14	BONUS:SAVE|BASE.Rod/Staff/Wand|11	BONUS:SAVE|BASE.Petrification/Polymorph|13	BONUS:SAVE|BASE.Breath Weapon|15	BONUS:SAVE|BASE.Spell|12	DEFINE:XPRequired|0	BONUS:ABILITYPOOL|Weapon Proficiencies|1	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|4	CAST:1
+1	BONUS:COMBAT|BASEAB|CL/3|TYPE=Base.REPLACE	BONUS:SAVE|BASE.Paralyzation/Poison/Death|14	BONUS:SAVE|BASE.Rod/Staff/Wand|11	BONUS:SAVE|BASE.Petrification/Polymorph|13	BONUS:SAVE|BASE.Breath Weapon|15	BONUS:SAVE|BASE.Spell|12	DEFINE:XPRequired|0	BONUS:ABILITYPOOL|Weapon Proficiencies|1	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|4	CAST:1
 2	BONUS:VAR|XPRequired|2500	CAST:2
 3	BONUS:VAR|XPRequired|5000	CAST:2,1
 4	BONUS:VAR|XPRequired|10000	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|1	CAST:3,2
@@ -156,9 +156,9 @@ CLASS:Mage	STARTSKILLPTS:2	DESC:Recommended minimum: INT 9.
 20	BONUS:VAR|XPRequired|3750000	CAST:5,5,5,5,5,4,3,3,2
 
 ###Block: Illusionist
-CLASS:Illusionist	HD:4	TYPE:PC.Base.Wizard	ABB:Ill	MAXLEVEL:20	SOURCEPAGE:p.44	SPELLTYPE:Arcane	MEMORIZE:YES	BONUS:CASTERLEVEL|Illusionist|CL
+CLASS:Illusionist	HD:4	TYPE:PC.Base.Wizard	FACT:ABB|Ill	MAXLEVEL:20	SOURCEPAGE:p.44	FACT:SpellType|Arcane	MEMORIZE:YES	BONUS:CASTERLEVEL|Illusionist|CL
 CLASS:Illusionist	STARTSKILLPTS:2	DESC:Recommended minimums: DEX 16, INT 9.
-1	BONUS:COMBAT|BAB|CL/3|TYPE=Base.REPLACE	BONUS:SAVE|BASE.Paralyzation/Poison/Death|14	BONUS:SAVE|BASE.Rod/Staff/Wand|11	BONUS:SAVE|BASE.Petrification/Polymorph|13	BONUS:SAVE|BASE.Breath Weapon|15	BONUS:SAVE|BASE.Spell|12	DEFINE:XPRequired|0	BONUS:ABILITYPOOL|Weapon Proficiencies|1	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|4	CAST:1
+1	BONUS:COMBAT|BASEAB|CL/3|TYPE=Base.REPLACE	BONUS:SAVE|BASE.Paralyzation/Poison/Death|14	BONUS:SAVE|BASE.Rod/Staff/Wand|11	BONUS:SAVE|BASE.Petrification/Polymorph|13	BONUS:SAVE|BASE.Breath Weapon|15	BONUS:SAVE|BASE.Spell|12	DEFINE:XPRequired|0	BONUS:ABILITYPOOL|Weapon Proficiencies|1	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|4	CAST:1
 2	BONUS:VAR|XPRequired|2500	CAST:2
 3	BONUS:VAR|XPRequired|5000	CAST:2,1
 4	BONUS:VAR|XPRequired|10000	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|1	CAST:3,2
@@ -180,11 +180,11 @@ CLASS:Illusionist	STARTSKILLPTS:2	DESC:Recommended minimums: DEX 16, INT 9.
 20	BONUS:VAR|XPRequired|3750000	CAST:5,5,5,5,5,4,3
 
 ###Block: Thief
-CLASS:Thief	HD:6	TYPE:PC.Base.Rogue	ABB:Thf	MAXLEVEL:20	SOURCEPAGE:p.48
+CLASS:Thief	HD:6	TYPE:PC.Base.Rogue	FACT:ABB|Thf	MAXLEVEL:20	SOURCEPAGE:p.48
 CLASS:Thief	STARTSKILLPTS:2	DESC:Recommended minimum: DEX 9.
 CLASS:Thief	AUTO:ARMORPROF|Leather
 CLASS:Thief	AUTO:LANG|Thieves Cant
-1	BONUS:COMBAT|BAB|CL/2|TYPE=Base.REPLACE	BONUS:SAVE|BASE.Paralyzation/Poison/Death|13	BONUS:SAVE|BASE.Rod/Staff/Wand|14	BONUS:SAVE|BASE.Petrification/Polymorph|12	BONUS:SAVE|BASE.Breath Weapon|16	BONUS:SAVE|BASE.Spell|15	DEFINE:XPRequired|0	BONUS:ABILITYPOOL|Weapon Proficiencies|2	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|3	BONUS:ABILITYPOOL|Thief Skill Points|60	ABILITY:Special Ability|AUTOMATIC|Thief ~ Backstab x2
+1	BONUS:COMBAT|BASEAB|CL/2|TYPE=Base.REPLACE	BONUS:SAVE|BASE.Paralyzation/Poison/Death|13	BONUS:SAVE|BASE.Rod/Staff/Wand|14	BONUS:SAVE|BASE.Petrification/Polymorph|12	BONUS:SAVE|BASE.Breath Weapon|16	BONUS:SAVE|BASE.Spell|15	DEFINE:XPRequired|0	BONUS:ABILITYPOOL|Weapon Proficiencies|2	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|3	BONUS:ABILITYPOOL|Thief Skill Points|60	ABILITY:Special Ability|AUTOMATIC|Thief ~ Backstab x2
 2	BONUS:VAR|XPRequired|1250	BONUS:ABILITYPOOL|Thief Skill Points|30
 3	BONUS:VAR|XPRequired|2500	BONUS:ABILITYPOOL|Thief Skill Points|30
 4	BONUS:VAR|XPRequired|5000	BONUS:ABILITYPOOL|Thief Skill Points|30	ABILITY:Special Ability|AUTOMATIC|Thief ~ Read Languages
@@ -206,10 +206,10 @@ CLASS:Thief	AUTO:LANG|Thieves Cant
 20	BONUS:VAR|XPRequired|2200000	BONUS:ABILITYPOOL|Thief Skill Points|30
 
 ###Block: Bard
-CLASS:Bard	HD:6	TYPE:PC.Base.Rogue	ABB:Brd	MAXLEVEL:20	SOURCEPAGE:p.52	SPELLTYPE:Arcane	MEMORIZE:YES	BONUS:CASTERLEVEL|Bard|CL
+CLASS:Bard	HD:6	TYPE:PC.Base.Rogue	FACT:ABB|Brd	MAXLEVEL:20	SOURCEPAGE:p.52	FACT:SpellType|Arcane	MEMORIZE:YES	BONUS:CASTERLEVEL|Bard|CL
 CLASS:Bard	STARTSKILLPTS:2	DESC:Recommended minimums: DEX 12, INT 13, CHA 15.
 CLASS:Bard	AUTO:ARMORPROF|Leather|Padded|Studded Leather
-1	BONUS:COMBAT|BAB|CL/2|TYPE=Base.REPLACE	BONUS:SAVE|BASE.Paralyzation/Poison/Death|13	BONUS:SAVE|BASE.Rod/Staff/Wand|14	BONUS:SAVE|BASE.Petrification/Polymorph|12	BONUS:SAVE|BASE.Breath Weapon|16	BONUS:SAVE|BASE.Spell|15	DEFINE:XPRequired|0	BONUS:ABILITYPOOL|Weapon Proficiencies|2	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|3	BONUS:ABILITYPOOL|Thief Skill Points|20	ABILITY:Special Ability|AUTOMATIC|Bard ~ Lore|Bard ~ Inspire Allies	CAST:0
+1	BONUS:COMBAT|BASEAB|CL/2|TYPE=Base.REPLACE	BONUS:SAVE|BASE.Paralyzation/Poison/Death|13	BONUS:SAVE|BASE.Rod/Staff/Wand|14	BONUS:SAVE|BASE.Petrification/Polymorph|12	BONUS:SAVE|BASE.Breath Weapon|16	BONUS:SAVE|BASE.Spell|15	DEFINE:XPRequired|0	BONUS:ABILITYPOOL|Weapon Proficiencies|2	BONUS:ABILITYPOOL|Non-Weapon Proficiencies|3	BONUS:ABILITYPOOL|Thief Skill Points|20	ABILITY:Special Ability|AUTOMATIC|Bard ~ Lore|Bard ~ Inspire Allies	CAST:0
 2	BONUS:VAR|XPRequired|1250	BONUS:ABILITYPOOL|Thief Skill Points|15	CAST:1
 3	BONUS:VAR|XPRequired|2500	BONUS:ABILITYPOOL|Thief Skill Points|15	CAST:2
 4	BONUS:VAR|XPRequired|5000	BONUS:ABILITYPOOL|Thief Skill Points|15	CAST:2,1
@@ -233,68 +233,106 @@ CLASS:Bard	AUTO:ARMORPROF|Leather|Padded|Studded Leather
 ###Block: Multiclass Combinations (FG&G Table 2.3)
 
 # Fighter/Cleric
-CLASS:Fighter/Cleric	HD:8	TYPE:PC.Multi	ABB:F/C	MAXLEVEL:20	SOURCEPAGE:p.17	DESC:WARNING - Normally available to: Dwarf, Elf, Gnome, Half-Elf, Halfling. Other race/class combinations may not be standard.
+CLASS:Fighter/Cleric	HD:8	TYPE:PC.Multi	FACT:ABB|F/C	MAXLEVEL:20	SOURCEPAGE:p.17	DESC:WARNING - Normally available to: Dwarf, Elf, Gnome, Half-Elf, Halfling. Other race/class combinations may not be standard.
 CLASS:Fighter/Cleric	STARTSKILLPTS:2
-1	BONUS:COMBAT|BAB|CL|TYPE=Base.REPLACE	DEFINE:XPRequired|0
+1	BONUS:COMBAT|BASEAB|CL|TYPE=Base.REPLACE	DEFINE:XPRequired|0
 
 # Fighter/Thief
-CLASS:Fighter/Thief	HD:8	TYPE:PC.Multi	ABB:F/T	MAXLEVEL:20	SOURCEPAGE:p.17	DESC:WARNING - Normally available to: Dwarf, Elf, Half-Elf, Halfling. Other race/class combinations may not be standard.
+CLASS:Fighter/Thief	HD:8	TYPE:PC.Multi	FACT:ABB|F/T	MAXLEVEL:20	SOURCEPAGE:p.17	DESC:WARNING - Normally available to: Dwarf, Elf, Half-Elf, Halfling. Other race/class combinations may not be standard.
 CLASS:Fighter/Thief	STARTSKILLPTS:2
-1	BONUS:COMBAT|BAB|CL|TYPE=Base.REPLACE	DEFINE:XPRequired|0
+1	BONUS:COMBAT|BASEAB|CL|TYPE=Base.REPLACE	DEFINE:XPRequired|0
 
 # Cleric/Thief
-CLASS:Cleric/Thief	HD:6	TYPE:PC.Multi	ABB:C/T	MAXLEVEL:20	SOURCEPAGE:p.17	DESC:WARNING - Normally available to: Dwarf, Gnome. Other race/class combinations may not be standard.
+CLASS:Cleric/Thief	HD:6	TYPE:PC.Multi	FACT:ABB|C/T	MAXLEVEL:20	SOURCEPAGE:p.17	DESC:WARNING - Normally available to: Dwarf, Gnome. Other race/class combinations may not be standard.
 CLASS:Cleric/Thief	STARTSKILLPTS:2
-1	BONUS:COMBAT|BAB|CL|TYPE=Base.REPLACE	DEFINE:XPRequired|0
+1	BONUS:COMBAT|BASEAB|CL|TYPE=Base.REPLACE	DEFINE:XPRequired|0
 
 # Fighter/Mage
-CLASS:Fighter/Mage	HD:6	TYPE:PC.Multi	ABB:F/M	MAXLEVEL:20	SOURCEPAGE:p.17	DESC:WARNING - Normally available to: Elf, Half-Elf. Other race/class combinations may not be standard.
+CLASS:Fighter/Mage	HD:6	TYPE:PC.Multi	FACT:ABB|F/M	MAXLEVEL:20	SOURCEPAGE:p.17	DESC:WARNING - Normally available to: Elf, Half-Elf. Other race/class combinations may not be standard.
 CLASS:Fighter/Mage	STARTSKILLPTS:2
-1	BONUS:COMBAT|BAB|CL|TYPE=Base.REPLACE	DEFINE:XPRequired|0
+1	BONUS:COMBAT|BASEAB|CL|TYPE=Base.REPLACE	DEFINE:XPRequired|0
 
 # Mage/Thief
-CLASS:Mage/Thief	HD:4	TYPE:PC.Multi	ABB:M/T	MAXLEVEL:20	SOURCEPAGE:p.17	DESC:WARNING - Normally available to: Elf, Half-Elf. Other race/class combinations may not be standard.
+CLASS:Mage/Thief	HD:4	TYPE:PC.Multi	FACT:ABB|M/T	MAXLEVEL:20	SOURCEPAGE:p.17	DESC:WARNING - Normally available to: Elf, Half-Elf. Other race/class combinations may not be standard.
 CLASS:Mage/Thief	STARTSKILLPTS:2
-1	BONUS:COMBAT|BAB|CL|TYPE=Base.REPLACE	DEFINE:XPRequired|0
+1	BONUS:COMBAT|BASEAB|CL|TYPE=Base.REPLACE	DEFINE:XPRequired|0
 
 # Cleric/Mage
-CLASS:Cleric/Mage	HD:6	TYPE:PC.Multi	ABB:C/M	MAXLEVEL:20	SOURCEPAGE:p.17	DESC:WARNING - Normally available to: Elf, Half-Elf. Other race/class combinations may not be standard.
+CLASS:Cleric/Mage	HD:6	TYPE:PC.Multi	FACT:ABB|C/M	MAXLEVEL:20	SOURCEPAGE:p.17	DESC:WARNING - Normally available to: Elf, Half-Elf. Other race/class combinations may not be standard.
 CLASS:Cleric/Mage	STARTSKILLPTS:2
-1	BONUS:COMBAT|BAB|CL|TYPE=Base.REPLACE	DEFINE:XPRequired|0
+1	BONUS:COMBAT|BASEAB|CL|TYPE=Base.REPLACE	DEFINE:XPRequired|0
 
 # Fighter/Mage/Thief
-CLASS:Fighter/Mage/Thief	HD:6	TYPE:PC.Multi	ABB:F/M/T	MAXLEVEL:20	SOURCEPAGE:p.17	DESC:WARNING - Normally available to: Elf, Half-Elf. Other race/class combinations may not be standard.
+CLASS:Fighter/Mage/Thief	HD:6	TYPE:PC.Multi	FACT:ABB|F/M/T	MAXLEVEL:20	SOURCEPAGE:p.17	DESC:WARNING - Normally available to: Elf, Half-Elf. Other race/class combinations may not be standard.
 CLASS:Fighter/Mage/Thief	STARTSKILLPTS:2
-1	BONUS:COMBAT|BAB|CL|TYPE=Base.REPLACE	DEFINE:XPRequired|0
+1	BONUS:COMBAT|BASEAB|CL|TYPE=Base.REPLACE	DEFINE:XPRequired|0
 
 # Cleric/Fighter/Mage
-CLASS:Cleric/Fighter/Mage	HD:6	TYPE:PC.Multi	ABB:C/F/M	MAXLEVEL:20	SOURCEPAGE:p.17	DESC:WARNING - Normally available to: Elf, Half-Elf. Other race/class combinations may not be standard.
+CLASS:Cleric/Fighter/Mage	HD:6	TYPE:PC.Multi	FACT:ABB|C/F/M	MAXLEVEL:20	SOURCEPAGE:p.17	DESC:WARNING - Normally available to: Elf, Half-Elf. Other race/class combinations may not be standard.
 CLASS:Cleric/Fighter/Mage	STARTSKILLPTS:2
-1	BONUS:COMBAT|BAB|CL|TYPE=Base.REPLACE	DEFINE:XPRequired|0
+1	BONUS:COMBAT|BASEAB|CL|TYPE=Base.REPLACE	DEFINE:XPRequired|0
 
 # Fighter/Illusionist
-CLASS:Fighter/Illusionist	HD:6	TYPE:PC.Multi	ABB:F/I	MAXLEVEL:20	SOURCEPAGE:p.17	DESC:WARNING - Normally available to: Gnome. Other race/class combinations may not be standard.
+CLASS:Fighter/Illusionist	HD:6	TYPE:PC.Multi	FACT:ABB|F/I	MAXLEVEL:20	SOURCEPAGE:p.17	DESC:WARNING - Normally available to: Gnome. Other race/class combinations may not be standard.
 CLASS:Fighter/Illusionist	STARTSKILLPTS:2
-1	BONUS:COMBAT|BAB|CL|TYPE=Base.REPLACE	DEFINE:XPRequired|0
+1	BONUS:COMBAT|BASEAB|CL|TYPE=Base.REPLACE	DEFINE:XPRequired|0
 
 # Cleric/Illusionist
-CLASS:Cleric/Illusionist	HD:6	TYPE:PC.Multi	ABB:C/I	MAXLEVEL:20	SOURCEPAGE:p.17	DESC:WARNING - Normally available to: Gnome. Other race/class combinations may not be standard.
+CLASS:Cleric/Illusionist	HD:6	TYPE:PC.Multi	FACT:ABB|C/I	MAXLEVEL:20	SOURCEPAGE:p.17	DESC:WARNING - Normally available to: Gnome. Other race/class combinations may not be standard.
 CLASS:Cleric/Illusionist	STARTSKILLPTS:2
-1	BONUS:COMBAT|BAB|CL|TYPE=Base.REPLACE	DEFINE:XPRequired|0
+1	BONUS:COMBAT|BASEAB|CL|TYPE=Base.REPLACE	DEFINE:XPRequired|0
 
 # Illusionist/Thief
-CLASS:Illusionist/Thief	HD:4	TYPE:PC.Multi	ABB:I/T	MAXLEVEL:20	SOURCEPAGE:p.17	DESC:WARNING - Normally available to: Gnome. Other race/class combinations may not be standard.
+CLASS:Illusionist/Thief	HD:4	TYPE:PC.Multi	FACT:ABB|I/T	MAXLEVEL:20	SOURCEPAGE:p.17	DESC:WARNING - Normally available to: Gnome. Other race/class combinations may not be standard.
 CLASS:Illusionist/Thief	STARTSKILLPTS:2
-1	BONUS:COMBAT|BAB|CL|TYPE=Base.REPLACE	DEFINE:XPRequired|0
+1	BONUS:COMBAT|BASEAB|CL|TYPE=Base.REPLACE	DEFINE:XPRequired|0
 
 # Cleric/Ranger
-CLASS:Cleric/Ranger	HD:8	TYPE:PC.Multi	ABB:C/R	MAXLEVEL:20	SOURCEPAGE:p.17	DESC:WARNING - Normally available to: Half-Elf. Other race/class combinations may not be standard.
+CLASS:Cleric/Ranger	HD:8	TYPE:PC.Multi	FACT:ABB|C/R	MAXLEVEL:20	SOURCEPAGE:p.17	DESC:WARNING - Normally available to: Half-Elf. Other race/class combinations may not be standard.
 CLASS:Cleric/Ranger	STARTSKILLPTS:2
-1	BONUS:COMBAT|BAB|CL|TYPE=Base.REPLACE	DEFINE:XPRequired|0
+1	BONUS:COMBAT|BASEAB|CL|TYPE=Base.REPLACE	DEFINE:XPRequired|0
 
 ###Block: Psionicist (skeleton)
 
 # Psionicist - Users fill from The Complete Psionics Handbook
-CLASS:Psionicist	HD:6	TYPE:PC.Base	ABB:Psi	MAXLEVEL:20	SOURCEPAGE:p.0	DESC:Psionicist class skeleton. Fill progression from The Complete Psionics Handbook.
+CLASS:Psionicist	HD:6	TYPE:PC.Base	FACT:ABB|Psi	MAXLEVEL:20	SOURCEPAGE:p.0	DESC:Psionicist class skeleton. Fill progression from The Complete Psionics Handbook.
 CLASS:Psionicist	STARTSKILLPTS:2
-1	BONUS:COMBAT|BAB|CL/3|TYPE=Base.REPLACE	DEFINE:XPRequired|0	DEFINE:PSP|0	DEFINE:MAC|10	DEFINE:MTHAC0|20	BONUS:SAVE|BASE.Paralyzation/Poison/Death|14	BONUS:SAVE|BASE.Rod/Staff/Wand|11	BONUS:SAVE|BASE.Petrification/Polymorph|13	BONUS:SAVE|BASE.Breath Weapon|15	BONUS:SAVE|BASE.Spell|12
+1	BONUS:COMBAT|BASEAB|CL/3|TYPE=Base.REPLACE	DEFINE:XPRequired|0	DEFINE:PSP|0	DEFINE:MAC|0	BONUS:VAR|MAC|10	DEFINE:MTHAC0|0	BONUS:VAR|MTHAC0|20	BONUS:SAVE|BASE.Paralyzation/Poison/Death|14	BONUS:SAVE|BASE.Rod/Staff/Wand|11	BONUS:SAVE|BASE.Petrification/Polymorph|13	BONUS:SAVE|BASE.Breath Weapon|15	BONUS:SAVE|BASE.Spell|12
+
+###Block: Monster HD Classes
+
+CLASS:Humanoid	HD:8	TYPE:Monster	FACT:ABB|Hum	MAXLEVEL:50	ROLE:Combat
+CLASS:Humanoid	STARTSKILLPTS:0
+1	BONUS:COMBAT|BASEAB|CL*3/4|TYPE=Base.REPLACE
+
+CLASS:Undead	HD:12	TYPE:Monster	FACT:ABB|Und	MAXLEVEL:50	ROLE:Combat
+CLASS:Undead	STARTSKILLPTS:0
+1	BONUS:COMBAT|BASEAB|CL/2|TYPE=Base.REPLACE
+
+CLASS:Animal	HD:8	TYPE:Monster	FACT:ABB|Anm	MAXLEVEL:50	ROLE:Combat
+CLASS:Animal	STARTSKILLPTS:0
+1	BONUS:COMBAT|BASEAB|CL*3/4|TYPE=Base.REPLACE
+
+CLASS:Magical Beast	HD:10	TYPE:Monster	FACT:ABB|MgB	MAXLEVEL:50	ROLE:Combat
+CLASS:Magical Beast	STARTSKILLPTS:0
+1	BONUS:COMBAT|BASEAB|CL|TYPE=Base.REPLACE
+
+CLASS:Dragon	HD:12	TYPE:Monster	FACT:ABB|Drg	MAXLEVEL:50	ROLE:Combat
+CLASS:Dragon	STARTSKILLPTS:0
+1	BONUS:COMBAT|BASEAB|CL|TYPE=Base.REPLACE
+
+CLASS:Ooze	HD:10	TYPE:Monster	FACT:ABB|Ooz	MAXLEVEL:50	ROLE:Combat
+CLASS:Ooze	STARTSKILLPTS:0
+1	BONUS:COMBAT|BASEAB|CL*3/4|TYPE=Base.REPLACE
+
+CLASS:Outsider	HD:8	TYPE:Monster	FACT:ABB|Out	MAXLEVEL:50	ROLE:Combat
+CLASS:Outsider	STARTSKILLPTS:0
+1	BONUS:COMBAT|BASEAB|CL|TYPE=Base.REPLACE
+
+CLASS:Elemental	HD:8	TYPE:Monster	FACT:ABB|Elm	MAXLEVEL:50	ROLE:Combat
+CLASS:Elemental	STARTSKILLPTS:0
+1	BONUS:COMBAT|BASEAB|CL*3/4|TYPE=Base.REPLACE
+
+CLASS:Construct	HD:10	TYPE:Monster	FACT:ABB|Con	MAXLEVEL:50	ROLE:Combat
+CLASS:Construct	STARTSKILLPTS:0
+1	BONUS:COMBAT|BASEAB|CL|TYPE=Base.REPLACE

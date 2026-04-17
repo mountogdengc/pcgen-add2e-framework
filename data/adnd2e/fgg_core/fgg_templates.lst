@@ -5,7 +5,7 @@ Multiclass x2	BONUS:HP|CURRENTMAX|/2	TYPE:Multiclass	VISIBLE:NO
 Multiclass x3	BONUS:HP|CURRENTMAX|/3	TYPE:Multiclass	VISIBLE:NO
 
 # Dual-Class (framework)
-Dual-Class	VISIBLE:YES	DESC:Old class abilities are dormant until new class level exceeds old class level.	DEFINE:DualClassOldLevel|0	DEFINE:DualClassDormant|1
+Dual-Class	VISIBLE:YES	DESC:Old class abilities are dormant until new class level exceeds old class level.	DEFINE:DualClassOldLevel|0	DEFINE:DualClassDormant|0	BONUS:VAR|DualClassDormant|1
 
 # Creature Templates
 Lycanthrope	VISIBLE:YES	DESC:Lycanthrope template - user fills from source book.	RACETYPE:Shapechanger

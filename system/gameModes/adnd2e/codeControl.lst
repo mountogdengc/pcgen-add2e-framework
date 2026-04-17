@@ -1,4 +1,2 @@
-# AD&D 2e - Code Control / Feature Flags
-
-ALIGNMENTFEATURE:YES
-DOMAINFEATURE:YES
+# AD&D 2e Code Control
+# Alignment and domain features are handled in the dataset

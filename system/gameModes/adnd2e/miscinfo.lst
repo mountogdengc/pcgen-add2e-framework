@@ -3,14 +3,12 @@
 
 LEVELMSG:Congratulations, you can advance with that much experience!
 ACNAME:Armor Class
-ACABREV:AC
 HPNAME:Hit Points
 HPABBREV:HP
 BONUSSTACKS:Defense.Dodge.Circumstance.NotRanged.NotFlatFooted
 CURRENCYUNIT:Gold Pieces
 CURRENCYUNITABBREV:gp
 DEFAULTUNITSET:Imperial
-DEFAULTVARIABLEVALUE:NUMBER|0
 
 # Tabs
 TAB:SUMMARY	NAME:in_summary	CONTEXT:tabpages\tabsummary.html
